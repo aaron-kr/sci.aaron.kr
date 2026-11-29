@@ -1,7 +1,7 @@
 ---
 hook_en: "What a billion-dollar deal says about the US battery market"
 hook_ko: "10억 달러 규모의 거래가 미국 배터리 시장에 대해 말해주는 것은 무엇인가"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

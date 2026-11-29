@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind"
 hook_ko: "다운로드: 35세 이하 혁신가 후보 접수가 시작되었으며, 마음을 들여다보는 바이오닉 창이 공개되었습니다"
-tags: []
+tags: ["ai-education"]
 authors: []
 embedded: false
 health_flourishing: false

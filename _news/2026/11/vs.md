@@ -1,7 +1,7 @@
 ---
 hook_en: "Samsung Electronics vs. BostonInnomix competes in humanoid 'robot hand' technology...The outcome is the drive system"
 hook_ko: "삼성전자 vs 보스턴다이내믹스, 휴머노이드 '로봇 손' 기술 경쟁…승부는 구동 방식"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: []
 embedded: false
 health_flourishing: false

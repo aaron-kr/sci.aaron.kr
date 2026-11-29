@@ -1,7 +1,7 @@
 ---
 hook_en: "XING Mobility Pitches Shipbuilders a Battery Proven Mostly on Land"
 hook_ko: "XING 모빌리티, 주로 육상에서 검증된 배터리로 조선업체에 제안"
-tags: []
+tags: ["autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false

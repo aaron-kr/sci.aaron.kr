@@ -1,7 +1,7 @@
 ---
 hook_en: "Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs"
 hook_ko: "Cairn: 얼어붙은 VLA 조향을 위한 객체 중심 3D 궤적 사전 정보"
-tags: []
+tags: ["manipulation", "reasoning"]
 authors: ["Agelos Kratimenos", "Kostas Daniilidis", "Evangelos Chatzipantazis"]
 embedded: false
 health_flourishing: false

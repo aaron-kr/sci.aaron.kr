@@ -1,7 +1,7 @@
 ---
 hook_en: "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics"
 hook_ko: "하나의 바다, 수많은 과제: 해양 로봇공학을 위한 데이터 기반 시뮬레이션 스위트 및 벤치마크"
-tags: []
+tags: ["benchmark", "dataset", "navigation"]
 authors: ["Shuaijun Liu", "Qifu Wen", "Xingwei Chen", "Xinwen Hu", "Feiyang You", "Sijia Chen", "Ningxin Su"]
 embedded: false
 health_flourishing: false

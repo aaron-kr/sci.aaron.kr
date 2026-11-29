@@ -1,7 +1,7 @@
 ---
 hook_en: "Why using rocks for carbon removal could eventually reduce crop growth"
 hook_ko: "탄소 제거에 암석을 사용하는 것이 결국 작물 성장에 미치는 영향은 무엇일까"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

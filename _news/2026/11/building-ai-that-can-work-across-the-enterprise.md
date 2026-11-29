@@ -1,7 +1,7 @@
 ---
 hook_en: "Building AI that can work across the enterprise"
 hook_ko: "기업 전반에서 작동할 수 있는 AI 구축하기"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

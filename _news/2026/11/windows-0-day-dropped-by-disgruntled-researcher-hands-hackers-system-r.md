@@ -1,7 +1,7 @@
 ---
 hook_en: "Windows 0-day dropped by disgruntled researcher hands hackers System rights"
 hook_ko: "불만을 품은 연구자의 손에 의해 윈도우 0-데이가 해커들의 시스템 권한으로 탈취되었습니다"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: AI’s judgment problem and carbon removal’s crop threat"
 hook_ko: "다운로드: 인공지능의 판단 문제와 탄소 제거가 농작물에 미치는 위협"
-tags: []
+tags: ["policy", "reasoning"]
 authors: []
 embedded: false
 health_flourishing: false

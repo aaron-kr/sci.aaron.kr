@@ -1,7 +1,7 @@
 ---
 hook_en: "Why Does Voice AI Still Struggle With Kenyans’ Speech?"
 hook_ko: "왜 음성 AI가 아직도 케냐인들의 말하기에 어려움을 겪을까?"
-tags: []
+tags: ["reasoning"]
 authors: []
 embedded: false
 health_flourishing: false

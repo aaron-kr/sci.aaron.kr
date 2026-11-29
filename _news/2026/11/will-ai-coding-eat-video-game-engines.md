@@ -1,7 +1,7 @@
 ---
 hook_en: "Will AI Coding Eat Video Game Engines?"
 hook_ko: "AI 코딩이 비디오 게임 엔진을 먹을까?"
-tags: []
+tags: ["vibe-coding", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

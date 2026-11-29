@@ -1,7 +1,7 @@
 ---
 hook_en: "Video Friday: NASA PROMISEs a New Moon Rover"
 hook_ko: "금요일 영상: NASA, 새로운 달 탐사 로버를 약속하다"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

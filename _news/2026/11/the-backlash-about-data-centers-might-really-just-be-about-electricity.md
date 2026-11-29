@@ -1,7 +1,7 @@
 ---
 hook_en: "The backlash about data centers might really just be about electricity"
 hook_ko: "데이터 센터에 대한 반발은 사실 전기 문제 때문일 수도 있습니다"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

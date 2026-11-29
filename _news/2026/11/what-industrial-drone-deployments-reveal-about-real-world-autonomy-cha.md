@@ -1,7 +1,7 @@
 ---
 hook_en: "What industrial drone deployments reveal about real-world autonomy challenges"
 hook_ko: "산업용 드론 배치가 실제 자율성 문제에 대해 알려주는 것은 무엇인가"
-tags: []
+tags: ["autonomous-driving", "industry"]
 authors: []
 embedded: false
 health_flourishing: false
