@@ -1,7 +1,7 @@
 ---
 hook_en: "When Does It Actually Make Sense to Put AI Into Products?"
 hook_ko: "제품에 AI를 도입하는 것이 실제로 언제 의미가 있을까요?"
-tags: []
+tags: ["industry", "policy"]
 authors: []
 embedded: false
 health_flourishing: false

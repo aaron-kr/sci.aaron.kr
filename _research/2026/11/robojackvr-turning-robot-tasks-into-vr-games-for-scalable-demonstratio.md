@@ -1,7 +1,7 @@
 ---
 hook_en: "RoboJackVR: Turning Robot Tasks into VR Games for Scalable Demonstration Collection"
 hook_ko: "로보잭VR: 로봇 작업을 VR 게임으로 전환하여 확장 가능한 시연 컬렉션 구축하기"
-tags: []
+tags: ["humanoids", "dataset"]
 authors: ["Ben Ma", "Jixuan Cai"]
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Dexterly UK launches 'Dexterly ViewInspect,' a warehouse safety compliance module"
 hook_ko: "英 덱소리, 창고안전 규제준수 모듈 ‘덱소리뷰인스펙트’ 출시"
-tags: []
+tags: ["industry", "policy"]
 authors: []
 embedded: false
 health_flourishing: false

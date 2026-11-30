@@ -1,7 +1,7 @@
 ---
 hook_en: "JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses"
 hook_ko: "JOVE ICE: AI 안경을 위한 의도 기반 클라우드-엣지 디바이스 협업"
-tags: []
+tags: ["humanoids"]
 authors: ["Yuyang Jin", "Bingfeng Pi", "Jiamei Sun", "Wei Jin", "Dongyang Wang", "Yunpeng Li", "Yan Bai", "Lei Zuo"]
 embedded: false
 health_flourishing: false

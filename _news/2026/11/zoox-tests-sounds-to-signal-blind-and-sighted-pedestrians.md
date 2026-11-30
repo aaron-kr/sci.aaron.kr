@@ -1,7 +1,7 @@
 ---
 hook_en: "Zoox Tests Sounds to Signal Blind and Sighted Pedestrians"
 hook_ko: "주크스, 시각 및 비장애인 보행자 신호용 소리 테스트 진행"
-tags: []
+tags: ["autonomous-driving", "human-in-the-loop"]
 authors: []
 embedded: false
 health_flourishing: false

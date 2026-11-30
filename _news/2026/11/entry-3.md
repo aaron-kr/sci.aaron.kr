@@ -1,7 +1,7 @@
 ---
 hook_en: "China's Dukorobotics enters Thailand...Expanding presence in Southeast Asia"
 hook_ko: "中 두코로보틱스, 태국 진출...동남아서 입지 확대"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

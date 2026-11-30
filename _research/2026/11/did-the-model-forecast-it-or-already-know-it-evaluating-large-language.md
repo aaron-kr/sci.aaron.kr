@@ -1,7 +1,7 @@
 ---
 hook_en: "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle"
 hook_ko: "모델이 예측한 것인가, 아니면 이미 알고 있었던 것인가? 시간 지식 그래프 오라클을 활용한 신약 표적 우선순위 결정을 위한 대형 언어 모델 평가"
-tags: []
+tags: ["biomedical", "evaluation", "reasoning"]
 authors: ["Pui Chung Siu", "Yuan Liang", "Claudia Cabrera", "Mani Mudaliar", "Arkaitz Zubiaga"]
 embedded: false
 health_flourishing: false
