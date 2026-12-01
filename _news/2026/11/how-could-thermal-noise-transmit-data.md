@@ -1,7 +1,7 @@
 ---
 hook_en: "How Could Thermal Noise Transmit Data?"
 hook_ko: "열 잡음이 어떻게 데이터를 전송할 수 있을까?"
-tags: []
+tags: ["reasoning"]
 authors: []
 embedded: false
 health_flourishing: false

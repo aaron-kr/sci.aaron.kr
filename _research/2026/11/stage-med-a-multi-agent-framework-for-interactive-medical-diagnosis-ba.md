@@ -1,7 +1,7 @@
 ---
 hook_en: "STAGE-Med: A Multi-Agent Framework for Interactive Medical Diagnosis Based on Structured Action Spaces and Global Exploration"
 hook_ko: "STAGE-Med: 구조화된 행동 공간과 전역 탐색 기반의 인터랙티브 의료 진단을 위한 다중 에이전트 프레임워크"
-tags: []
+tags: ["multi-agent", "medical-diagnosis", "reasoning"]
 authors: ["Weiqi Li", "Zihao Pu", "Mengyun Zhang", "Haiyu Mao"]
 embedded: false
 health_flourishing: false
