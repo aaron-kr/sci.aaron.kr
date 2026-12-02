@@ -1,7 +1,7 @@
 ---
 hook_en: "Graph-Based Aggregation for Writer Identification and Retrieval"
 hook_ko: "작가 식별 및 검색을 위한 그래프 기반 집계"
-tags: []
+tags: ["handwriting", "document-parsing"]
 authors: ["Oliver Pilizar", "Marco Peer", "Florian Kleber"]
 embedded: false
 health_flourishing: false

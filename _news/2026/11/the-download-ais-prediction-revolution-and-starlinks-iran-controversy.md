@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: AI’s prediction revolution and Starlink’s Iran controversy"
 hook_ko: "다운로드: AI 예측 혁명과 스타링크의 이란 논란"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

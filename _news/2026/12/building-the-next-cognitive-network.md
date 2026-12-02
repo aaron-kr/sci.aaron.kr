@@ -1,6 +1,6 @@
 ---
-hook_en: "Evolving metal extraction processes"
-hook_ko: "진화하는 금속 추출 공정"
+hook_en: "Building the next cognitive network"
+hook_ko: "다음 인지 네트워크 구축하기"
 tags: []
 authors: []
 embedded: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "Evolving metal extraction processes"
+title: "Building the next cognitive network"
 source: "MIT Technology Review"
 source_lang: "en"
-source_url: "https://www.technologyreview.com/2026/11/10/1147726/evolving-metal-extraction-processes/"
+source_url: "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
 topic: "general-ai"
-date: "2026-11-10"
+date: "2026-12-01"
 thumb: null
-dedup_key: "https://www.technologyreview.com/2026/11/10/1147726/evolving-metal-extraction-processes/"
+dedup_key: "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
 ---

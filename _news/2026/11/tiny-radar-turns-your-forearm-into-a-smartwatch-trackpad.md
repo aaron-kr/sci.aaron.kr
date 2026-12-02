@@ -1,7 +1,7 @@
 ---
 hook_en: "Tiny Radar Turns Your Forearm into a Smartwatch Trackpad"
 hook_ko: "작은 레이더가 당신의 팔뚝을 스마트워치 트랙패드로 바꿔줍니다"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false
