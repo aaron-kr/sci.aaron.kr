@@ -1,6 +1,6 @@
 ---
-hook_en: "What to know about this year’s UN climate talks"
-hook_ko: "올해 유엔 기후 회담에 대해 알아야 할 점은 무엇인가"
+hook_en: "Rethinking governance for AI at scale"
+hook_ko: "대규모 AI 거버넌스 재고하기"
 tags: []
 authors: []
 embedded: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "What to know about this year’s UN climate talks"
+title: "Rethinking governance for AI at scale"
 source: "MIT Technology Review"
 source_lang: "en"
-source_url: "https://www.technologyreview.com/2026/11/11/1148308/un-climate-talks/"
+source_url: "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
 topic: "general-ai"
-date: "2026-11-11"
+date: "2026-12-03"
 thumb: null
-dedup_key: "https://www.technologyreview.com/2026/11/11/1148308/un-climate-talks/"
+dedup_key: "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
 ---

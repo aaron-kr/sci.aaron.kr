@@ -1,7 +1,7 @@
 ---
 hook_en: "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training"
 hook_ko: "EnvOpt: 에이전트 사후 학습을 위한 폐쇄 루프 환경 최적화"
-tags: []
+tags: ["training-efficiency"]
 authors: ["Zisu Huang", "Zicong Zhang", "Jingwen Xu", "Rui Wang", "Yifan Yang", "Muzhao Tian", "Xuemei Gao", "Qi Dai", "Bei Liu", "Kai Qiu", "Dongdong Chen", "Xiaoqing Zheng", "Chong Luo"]
 embedded: false
 health_flourishing: false

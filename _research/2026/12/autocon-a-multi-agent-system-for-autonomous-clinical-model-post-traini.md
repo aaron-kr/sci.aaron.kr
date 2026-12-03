@@ -1,7 +1,7 @@
 ---
 hook_en: "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training"
 hook_ko: "AutoCon: 자율 임상 모델 사후 학습을 위한 다중 에이전트 시스템"
-tags: []
+tags: ["multi-agent", "clinical", "training-efficiency"]
 authors: ["Akshat Choube", "Mohsen Sharifi Renani", "Meysam Ghaffari", "Junda Wang", "Varun Mishra", "Carlos Morato"]
 embedded: false
 health_flourishing: false

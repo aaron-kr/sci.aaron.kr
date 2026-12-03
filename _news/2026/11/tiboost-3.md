@@ -1,7 +1,7 @@
 ---
 hook_en: "Dogu Robotics Wins 3rd Place at Taiwan's Global Startup Competition 'TiBOOST'"
 hook_ko: "도구로보틱스, 대만 글로벌 스타트업 경진대회 ‘TiBOOST’ 3위 수상"
-tags: []
+tags: ["humanoids", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

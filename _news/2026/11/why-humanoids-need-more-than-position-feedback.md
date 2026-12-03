@@ -1,7 +1,7 @@
 ---
 hook_en: "Why humanoids need more than position feedback"
 hook_ko: "왜 휴머노이드 로봇은 위치 피드백 이상의 것이 필요한가"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: []
 embedded: false
 health_flourishing: false

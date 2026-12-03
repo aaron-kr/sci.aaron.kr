@@ -1,7 +1,7 @@
 ---
 hook_en: "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces"
 hook_ko: "금요일 영상: 드론이 좁은 공간을 통과하기 위해 스스로를 압축한다"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

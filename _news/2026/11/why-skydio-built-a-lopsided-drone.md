@@ -1,7 +1,7 @@
 ---
 hook_en: "Why Skydio Built a Lopsided Drone"
 hook_ko: "스카이디오가 한쪽으로 기운 드론을 만든 이유는 무엇일까"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false
