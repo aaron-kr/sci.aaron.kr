@@ -1,7 +1,7 @@
 ---
 hook_en: "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem"
 hook_ko: "세이지-메드-하니스: 함께 진화하는 구성 요소 생태계로 의료제 확장하기"
-tags: []
+tags: ["training-efficiency", "reasoning"]
 authors: ["Jiashi Lin", "Jianghan Shen", "Chenyu Wang", "Jie Huang", "Yiling Zhou", "Junzhi Ning", "Lu Lu", "Mouxiao Bian", "Yun Zhong", "Shaocong Wei", "Min Cen", "Jiawei Chen", "Ye Du", "Sida Song", "Huihui Xu", "Tianbin Li", "Diping Song", "Jin Ye", "Weiqian Zhao", "Wei Li", "Cheng Tang", "Qiujuan Yan", "Jinru Ding", "Kangkun Mao", "Zheng Yuan", "Rongzhao Zhang", "Fang Yan", "Minghui Zhang", "Ming Hu", "Junjun He", "Na Zou", "Jie Xu", "Yirong Chen", "Ziyan Huang"]
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "SynPath-MAS: Multi-Agent Generation of Patient-Specific Clinical Pathways After Emergency Department Admission"
 hook_ko: "SynPath-MAS: 응급실 입원 후 환자 맞춤형 임상 경로의 다중 에이전트 생성"
-tags: []
+tags: ["multi-agent", "clinical"]
 authors: ["Jingyao Cai", "Bao Huarui", "William Poulett", "Jonathan Pearson", "Xiaowan Li", "Xiaosong Yang"]
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Why a Computer Scientist Thinks Superintelligence Won’t Happen"
 hook_ko: "컴퓨터 과학자가 초지능이 일어나지 않을 것이라고 생각하는 이유"
-tags: []
+tags: ["reasoning"]
 authors: []
 embedded: false
 health_flourishing: false

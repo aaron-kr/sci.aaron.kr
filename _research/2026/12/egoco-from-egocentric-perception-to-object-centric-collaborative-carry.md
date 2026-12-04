@@ -1,7 +1,7 @@
 ---
 hook_en: "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying"
 hook_ko: "에고코: 자기중심적 인식에서 객체중심 협력적 운반으로"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: ["Qixin Xiao", "Zhengjie Xu", "Ye Li", "Haochen Liu", "Stella X. Yu"]
 embedded: false
 health_flourishing: false

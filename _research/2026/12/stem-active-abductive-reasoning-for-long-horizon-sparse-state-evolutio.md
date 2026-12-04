@@ -1,7 +1,7 @@
 ---
 hook_en: "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory"
 hook_ko: "STEM: 시공간적 일화 기억을 통한 장기 희소 상태 진화를 위한 능동적 귀납적 추론"
-tags: []
+tags: ["reasoning"]
 authors: ["Han Wu", "Hongyu Chen", "Hongyan Zhang"]
 embedded: false
 health_flourishing: false

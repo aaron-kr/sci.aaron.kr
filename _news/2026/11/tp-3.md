@@ -1,7 +1,7 @@
 ---
 hook_en: "Incheon TP to Host the 3rd Incheon Future Car Tech Forum"
 hook_ko: "인천TP, ‘제3회 인천 미래차 테크포럼’ 개최"
-tags: []
+tags: ["autonomous-driving", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

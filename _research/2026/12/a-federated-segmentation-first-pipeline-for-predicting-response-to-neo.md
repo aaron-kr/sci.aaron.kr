@@ -1,7 +1,7 @@
 ---
 hook_en: "A Federated, Segmentation-First Pipeline for Predicting Response to Neoadjuvant Chemotherapy in Breast Cancer Across Spanish Hospitals"
 hook_ko: "스페인 병원 전반에서 유방암 신보조 화학요법 반응 예측을 위한 연합 세분화 우선 파이프라인"
-tags: []
+tags: ["biomedical", "dataset"]
 authors: ["Sebastian Ibarra", "Iratxe Moya", "Carlos Martín-Isla", "Fotios Avgoustidis", "Alessandro Catanese", "Antonio Mariscal Martínez", "Luís Martí Bonmatí", "Gloria Ribas Despuig", "Xavier Bargalló", "Santiago Frid", "Sergi Ganau", "Marcos Costilla", "Javier del Riego", "Mariona Quintana", "Karim Lekadir"]
 embedded: false
 health_flourishing: false
