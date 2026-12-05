@@ -1,7 +1,7 @@
 ---
 hook_en: "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually"
 hook_ko: "앤트로픽의 충격적인 암호학 혁신은 사실 꽤 괜찮아요"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

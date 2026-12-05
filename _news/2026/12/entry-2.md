@@ -1,7 +1,7 @@
 ---
 hook_en: "UND Robotics signs official partnership with Germany's largest automation platform, 'Unchained Robotics'… Full-scale push into the European market"
 hook_ko: "유엔디로보틱스, 獨 최대 자동화 플랫폼 ‘언체인드 로보틱스’와 공식 파트너십 체결… 유럽 시장 본격 공략"
-tags: []
+tags: ["humanoids", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

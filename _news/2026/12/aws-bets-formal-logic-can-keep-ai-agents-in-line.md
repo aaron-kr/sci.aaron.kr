@@ -1,7 +1,7 @@
 ---
 hook_en: "AWS Bets Formal Logic Can Keep AI Agents in Line"
 hook_ko: "AWS, 형식 논리가 AI 에이전트를 제어할 수 있다고 주장하다"
-tags: []
+tags: ["reasoning"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "e-con Systems launches the Darsi Ultra edge AI compute platform"
 hook_ko: "e-con 시스템즈가 Darsi 울트라 엣지 AI 컴퓨팅 플랫폼을 출시했습니다"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

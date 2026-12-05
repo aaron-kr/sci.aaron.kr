@@ -1,7 +1,7 @@
 ---
-hook_en: "Video Friday: NASA PROMISEs a New Moon Rover"
-hook_ko: "금요일 영상: NASA, 새로운 달 탐사 로버를 약속하다"
-tags: ["humanoids"]
+hook_en: "Video Friday: The Robot You’ll Want to Hug"
+hook_ko: "금요일 영상: 당신이 안아주고 싶은 로봇"
+tags: []
 authors: []
 embedded: false
 health_flourishing: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "Video Friday: NASA PROMISEs a New Moon Rover"
+title: "Video Friday: The Robot You’ll Want to Hug"
 source: "IEEE Spectrum Robotics"
 source_lang: "en"
-source_url: "https://spectrum.ieee.org/video-friday-moon-rover-promise"
+source_url: "https://spectrum.ieee.org/video-friday-general-purpose-robot"
 topic: "physical-ai"
-date: "2026-11-13"
+date: "2026-12-04"
 thumb: null
-dedup_key: "https://spectrum.ieee.org/video-friday-moon-rover-promise"
+dedup_key: "https://spectrum.ieee.org/video-friday-general-purpose-robot"
 ---

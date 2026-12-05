@@ -1,7 +1,7 @@
 ---
 hook_en: "U.S. Subrobotics Unveils AI Foundation Model for Understanding Pedestrian Intent"
 hook_ko: "美 서브로보틱스, 보행자 의도 파악하는 로봇 AI 파운데이션 모델 공개"
-tags: []
+tags: ["humanoids", "navigation"]
 authors: []
 embedded: false
 health_flourishing: false

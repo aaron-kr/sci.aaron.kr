@@ -1,7 +1,7 @@
 ---
 hook_en: "AI Safety Has a Lot to Learn From Aviation"
 hook_ko: "AI 안전은 항공 분야로부터 배울 점이 많다"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

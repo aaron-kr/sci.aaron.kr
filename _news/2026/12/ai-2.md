@@ -1,7 +1,7 @@
 ---
 hook_en: "Korea Institute for Robot Industry Advancement Supports AI Robot Creative Education for Underprivileged Children"
 hook_ko: "한국로봇산업진흥원, 소외계층 아동 대상 AI 로봇 창의 교육 지원"
-tags: []
+tags: ["ai-education", "humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Korea Open Cyber University and Korea AI·Robot Industry Association Sign Agreement to Foster Talent for the Robot Industry in the Era of Physical AI"
 hook_ko: "한국열린사이버대–한국AI·로봇산업협회, 피지컬AI 시대 로봇산업 인재 양성 업무협약 체결"
-tags: []
+tags: ["humanoids", "ai-education"]
 authors: []
 embedded: false
 health_flourishing: false

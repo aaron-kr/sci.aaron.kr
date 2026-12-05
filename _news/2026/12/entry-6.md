@@ -1,7 +1,7 @@
 ---
 hook_en: "China pushes to establish national standards for humanoid robot ethics…Prevention of Emotional Dependence"
 hook_ko: "중국, 휴머노이드 로봇 윤리 국가표준 제정 추진…정서적 의존 방지"
-tags: []
+tags: ["humanoids", "policy"]
 authors: []
 embedded: false
 health_flourishing: false

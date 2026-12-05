@@ -1,7 +1,7 @@
 ---
 hook_en: "Waymo Forms Strategic Partnership with AMD for Autonomous Driving Computing"
 hook_ko: "美 웨이모, AMD와 자율주행 컴퓨팅 전략적 파트너십 체결"
-tags: []
+tags: ["autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false

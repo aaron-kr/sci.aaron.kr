@@ -1,7 +1,7 @@
 ---
 hook_en: "AMD and Italian company Generics Bionics to create Europe's largest Physical AI hub"
 hook_ko: "AMD-伊 제너러티브 바이오닉스, 유럽 최대 피지컬AI 허브 만든다"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

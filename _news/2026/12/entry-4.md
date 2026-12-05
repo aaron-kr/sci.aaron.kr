@@ -1,7 +1,7 @@
 ---
 hook_en: "The Robotics signs a pilot use agreement for the innovative 'BotBox' robot for Daejeon Yuseong-gu, Buk Daejeon Nonghyup, and Daejeon Jinjam Nonghyup"
 hook_ko: "더로보틱스, 대전 유성구, 북대전농협, 대전진잠농협, 험지 전용 로봇 ‘봇박스’ 혁신제품 시범사용 협약 체결"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

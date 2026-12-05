@@ -1,7 +1,7 @@
 ---
 hook_en: "EmotionWave Expands Global Physical AI and Humanoid Business in Tokyo, Japan"
 hook_ko: "이모션웨이브, 日 도쿄서 글로벌 피지컬 AI·휴머노이드 사업 확대"
-tags: []
+tags: ["humanoids", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

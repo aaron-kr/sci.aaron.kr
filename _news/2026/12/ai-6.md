@@ -1,7 +1,7 @@
 ---
 hook_en: "NexStep completes the Army Headquarters' 'AI-based Border Operation System LiDAR Technology Demonstration' project"
 hook_ko: "넥스텝, 육군본부 ‘AI 기반 경계작전체계 라이다 기술 실증’ 사업 완료"
-tags: []
+tags: ["autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false
