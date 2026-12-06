@@ -1,7 +1,7 @@
 ---
 hook_en: "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller"
 hook_ko: "인볼트 3D 비전은 유니버설 로봇의 7세대 컨트롤러에서 작동합니다"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

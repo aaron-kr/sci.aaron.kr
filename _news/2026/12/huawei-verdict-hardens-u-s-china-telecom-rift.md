@@ -1,7 +1,7 @@
 ---
 hook_en: "Huawei Verdict Hardens U.S.-China Telecom Rift"
 hook_ko: "화웨이의 판결이 미중 통신 격차를 더욱 심화시켰다"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

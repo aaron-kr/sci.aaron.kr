@@ -1,7 +1,7 @@
 ---
 hook_en: "U.S. Nico Robotics unveils large-scale AI-powered weeders for specialty crop farming"
 hook_ko: "美 니코 로보틱스, 대규모 특수작물 농사용 광폭 AI 제초기 공개"
-tags: []
+tags: ["humanoids", "autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false

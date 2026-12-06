@@ -1,7 +1,7 @@
 ---
 hook_en: "Mercedes Takes on Tesla’s Full Self Driving"
 hook_ko: "메르세데스, 테슬라의 완전 자율주행 도전에 나서다"
-tags: []
+tags: ["autonomous-driving", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

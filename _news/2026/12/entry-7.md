@@ -1,7 +1,7 @@
 ---
 hook_en: "Hyundai Motor Group's Motional to Launch Fully Driverless Robotaxi Commercial Service in Las Vegas, USA"
 hook_ko: "현대차그룹 모셔널, 美 라스베이거스서 완전 무인 로보택시 상용 서비스"
-tags: []
+tags: ["autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false

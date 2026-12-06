@@ -1,7 +1,7 @@
 ---
 hook_en: "JM Robotics Joins Forces with Seoul Hyundai Education Foundation to Train Physical AI Specialists"
 hook_ko: "제이엠로보틱스, 서울현대교육재단과 피지컬 AI 전문인력 양성 ‘맞손’"
-tags: []
+tags: ["humanoids", "ai-education"]
 authors: []
 embedded: false
 health_flourishing: false

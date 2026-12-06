@@ -1,7 +1,7 @@
 ---
 hook_en: "Wii Robotics unveils next-generation wearable robot 'WIM EX'"
 hook_ko: "위로보틱스, 차세대 웨어러블 로봇 ‘윔 EX’ 공개"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Here’s how AI is hijacking the drug industry from the inside"
 hook_ko: "AI가 약 산업을 내부에서 어떻게 장악하고 있는지 알려드립니다"
-tags: []
+tags: ["industry", "policy"]
 authors: []
 embedded: false
 health_flourishing: false

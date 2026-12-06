@@ -1,7 +1,7 @@
 ---
 hook_en: "Chinese Galbot reveals 'pen-spinning' robotic hand technology"
 hook_ko: "中 갤봇, '펜 돌리는' 로봇핸드 기술 공개"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: []
 embedded: false
 health_flourishing: false

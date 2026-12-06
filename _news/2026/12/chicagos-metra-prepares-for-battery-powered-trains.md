@@ -1,7 +1,7 @@
 ---
 hook_en: "Chicago’s Metra Prepares for Battery-Powered Trains"
 hook_ko: "시카고 메트라, 배터리 구동 열차 준비에 나서다"
-tags: []
+tags: ["autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false

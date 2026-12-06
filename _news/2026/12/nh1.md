@@ -1,7 +1,7 @@
 ---
 hook_en: "Italian company Frensilia launches 'NH1 Era,' a robotic hand for industrial humanoid and collaborative robots"
 hook_ko: "伊 프렌실리아, 산업용 휴머노이드·협동로봇용 로봇 손 ‘NH1 에라’ 출시"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: []
 embedded: false
 health_flourishing: false

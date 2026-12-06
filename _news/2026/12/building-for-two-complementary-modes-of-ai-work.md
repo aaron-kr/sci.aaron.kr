@@ -1,7 +1,7 @@
 ---
 hook_en: "Building for two complementary modes of AI work"
 hook_ko: "두 가지 상호 보완적인 AI 작업 방식을 위한 구축"
-tags: []
+tags: ["human-in-the-loop"]
 authors: []
 embedded: false
 health_flourishing: false

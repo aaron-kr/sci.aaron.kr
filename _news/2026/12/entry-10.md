@@ -1,7 +1,7 @@
 ---
 hook_en: "US Sensory Robotics and Turul Robotics Provide Fence-Free Robot Machining Safety"
 hook_ko: "美 센서리 로보틱스-투룰 로보틱스, 울타리 없는 로봇 가공 안전성 제공"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: []
 embedded: false
 health_flourishing: false

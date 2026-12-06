@@ -1,7 +1,7 @@
 ---
 hook_en: "How Generative Bionics built a humanoid robot in six months"
 hook_ko: "생성 바이오닉스가 6개월 만에 휴머노이드 로봇을 만든 방법"
-tags: []
+tags: ["humanoids", "industry"]
 authors: []
 embedded: false
 health_flourishing: false
