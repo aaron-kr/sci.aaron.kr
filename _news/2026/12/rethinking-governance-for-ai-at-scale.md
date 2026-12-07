@@ -1,7 +1,7 @@
 ---
 hook_en: "Rethinking governance for AI at scale"
 hook_ko: "대규모 AI 거버넌스 재고하기"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Proception takes hands-first approach with Pro-1 robot"
 hook_ko: "프로시전은 Pro-1 로봇과 함께 손부터 잡는 방식을 채택합니다"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: []
 embedded: false
 health_flourishing: false

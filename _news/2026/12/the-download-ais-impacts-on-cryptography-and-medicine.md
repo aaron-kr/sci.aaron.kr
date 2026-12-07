@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: AI’s impacts on cryptography and medicine"
 hook_ko: "다운로드: 암호학과 의학에 미치는 AI의 영향"
-tags: []
+tags: ["policy", "clinical"]
 authors: []
 embedded: false
 health_flourishing: false

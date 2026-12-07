@@ -1,7 +1,7 @@
 ---
 hook_en: "Securing the enterprise with AI detection and response"
 hook_ko: "AI 탐지 및 대응으로 기업 보안 강화하기"
-tags: []
+tags: ["policy", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

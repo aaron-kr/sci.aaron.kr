@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: Air-breathing satellites and AI’s drug industry takeover"
 hook_ko: "다운로드: 공기 호흡 위성과 인공지능의 제약 산업 장악"
-tags: []
+tags: ["ai-education", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

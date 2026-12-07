@@ -1,7 +1,7 @@
 ---
 hook_en: "NSA advises immediate transition to quantum-safe crypto. What you should know."
 hook_ko: "NSA는 즉시 양자 안전 암호화폐로 전환할 것을 권고합니다. 알아야 할 사항."
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

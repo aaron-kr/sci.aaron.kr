@@ -1,7 +1,7 @@
 ---
 hook_en: "Mensrofick launches 'CLOAD for Manufacturing\""
 hook_ko: "美 앤스로픽, ‘제조용 클로드’ 출시"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

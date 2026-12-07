@@ -1,7 +1,7 @@
 ---
 hook_en: "SafeWorld collaborates with NVIDIA to further safety testing for robotics"
 hook_ko: "SafeWorld가 로봇 안전 테스트를 강화하기 위해 NVIDIA와 협력합니다"
-tags: []
+tags: ["humanoids", "policy"]
 authors: []
 embedded: false
 health_flourishing: false

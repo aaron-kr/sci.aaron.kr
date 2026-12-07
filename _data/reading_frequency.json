@@ -2457,7 +2457,7 @@
      "date": "2026-12-07",
      "count": 0,
      "level": 0,
-     "future": true
+     "future": false
     },
     {
      "date": "2026-12-08",
@@ -2494,5 +2494,5 @@
  ],
  "total": 0,
  "streak": 0,
- "generated": "2026-12-06"
+ "generated": "2026-12-07"
 }

@@ -1,7 +1,7 @@
 ---
 hook_en: "Raising the stakes for enterprise networks with AI modernization"
 hook_ko: "AI 현대화로 기업 네트워크의 위협 수준을 높이다"
-tags: []
+tags: ["industry", "policy"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "VMware migration reduces Romanoff Renovations IT costs by 40 percent"
 hook_ko: "VMware 마이그레이션으로 Romanoff 리노베이션의 IT 비용이 40% 감소했습니다"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false
