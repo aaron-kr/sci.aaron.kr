@@ -1,0 +1,27 @@
+---
+hook_en: "What a recurrent population must preserve to remember"
+hook_ko: "반복되는 집단이 기억하기 위해 반드시 보존해야 할 것은 무엇인가"
+tags: []
+authors: ["Daison Darlan", "Adeyinka Adedigba", "Rammohan Mallipeddi"]
+embedded: false
+health_flourishing: false
+ai_education: false
+coverage_en: null
+coverage_ko: null
+gap: null
+marked_for_class: false
+commentary_worthy: false
+commentary_url: null
+commentary_video_url: null
+pin_priority: null
+pin_own_research: false
+pin_image: null
+raw_wire: false
+title_en: "What a recurrent population must preserve to remember"
+source: "arXiv cs.LG"
+source_lang: "en"
+source_url: "http://arxiv.org/abs/2612.10343v1"
+topic: "general-ai"
+date: "2026-12-07"
+dedup_key: "http://arxiv.org/abs/2612.10343v1"
+---
