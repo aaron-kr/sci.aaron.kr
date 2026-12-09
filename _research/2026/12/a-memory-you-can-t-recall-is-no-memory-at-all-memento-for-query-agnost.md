@@ -1,7 +1,7 @@
 ---
 hook_en: "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference"
 hook_ko: "기억해낼 수 없는 메모리는 사실 기억이 없는 것이다: 멀티턴 추론에서 질의에 독립적인 KV 캐시 압축을 위한 MEMENTO"
-tags: []
+tags: ["training-efficiency"]
 authors: ["Liangzhao Chen", "Hoang Anh Duy Le", "Jianwen Xie", "Zhuang Wang", "Anshumali Shrivastava", "Zhaozhuo Xu"]
 embedded: false
 health_flourishing: false

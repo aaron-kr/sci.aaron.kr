@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: a living liver, a billion-dollar battery deal, and AI hype"
 hook_ko: "다운로드: 살아있는 간, 수십억 달러 규모의 배터리 계약, 그리고 AI 열풍"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

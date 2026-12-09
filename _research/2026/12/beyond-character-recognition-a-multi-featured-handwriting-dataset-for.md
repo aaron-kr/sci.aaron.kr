@@ -1,7 +1,7 @@
 ---
 hook_en: "Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis"
 hook_ko: "문자 인식을 넘어서: 인구통계 속성 분석을 위한 다중 특징 손글씨 데이터셋"
-tags: []
+tags: ["handwriting", "dataset", "demographic-analysis"]
 authors: ["Mehmet Tutar", "Serdar Ciftci"]
 embedded: false
 health_flourishing: false

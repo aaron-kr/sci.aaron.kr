@@ -1,7 +1,7 @@
 ---
-hook_en: "AI Is Giving Optical Computing Another Shot"
-hook_ko: "인공지능이 광학 컴퓨팅에 새로운 도전을 던지다"
-tags: ["industry"]
+hook_en: "Secret AI Discoveries Prompt Cryptographers to Sound the Alarm"
+hook_ko: "비밀스러운 AI 발견, 암호학자들에 경고음 켜게 하다"
+tags: []
 authors: []
 embedded: false
 health_flourishing: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "AI Is Giving Optical Computing Another Shot"
+title: "Secret AI Discoveries Prompt Cryptographers to Sound the Alarm"
 source: "IEEE Spectrum (all topics)"
 source_lang: "en"
-source_url: "https://spectrum.ieee.org/optical-computing-ai"
+source_url: "https://spectrum.ieee.org/rsa-cryptography-ai-nsa"
 topic: "general-ai"
-date: "2026-11-17"
+date: "2026-12-08"
 thumb: null
-dedup_key: "https://spectrum.ieee.org/optical-computing-ai"
+dedup_key: "https://spectrum.ieee.org/rsa-cryptography-ai-nsa"
 ---

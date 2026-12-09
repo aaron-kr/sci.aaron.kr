@@ -1,7 +1,7 @@
 ---
 hook_en: "DARL-Pack: Dual-Attention Reinforcement Learning for Online 3D Bin Packing in Robotic Palletizing"
 hook_ko: "DARL-Pack: 로봇 팔레타이징에서 온라인 3D 빈 패킹을 위한 이중 주의 강화학습"
-tags: []
+tags: ["manipulation", "reinforcement-learning"]
 authors: ["Beomjoon Lee", "Wook Ko", "Changjoo Nam"]
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "What a recurrent population must preserve to remember"
 hook_ko: "반복되는 집단이 기억하기 위해 반드시 보존해야 할 것은 무엇인가"
-tags: []
+tags: ["reasoning"]
 authors: ["Daison Darlan", "Adeyinka Adedigba", "Rammohan Mallipeddi"]
 embedded: false
 health_flourishing: false
