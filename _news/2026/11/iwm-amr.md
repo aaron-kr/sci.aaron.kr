@@ -1,7 +1,7 @@
 ---
 hook_en: "Kinco iWM Achieves Success in Low-Profile AMR Servo Wheel Modules"
 hook_ko: "中 킨코 iWM, 저상형 AMR용 서보휠모듈즈 성과"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: []
 embedded: false
 health_flourishing: false

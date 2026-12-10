@@ -1,7 +1,7 @@
 ---
 hook_en: "Brazil Bets on Building Its Own AI Capabilities"
 hook_ko: "브라질, 자체 AI 역량 구축에 베팅하다"
-tags: []
+tags: ["policy", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

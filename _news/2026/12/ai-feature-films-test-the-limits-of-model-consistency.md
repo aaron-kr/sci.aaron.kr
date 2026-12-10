@@ -1,7 +1,7 @@
 ---
-hook_en: "Build a Personal Brand to Help Employers Find You"
-hook_ko: "고용주가 당신을 찾을 수 있도록 개인 브랜드를 구축하세요"
-tags: []
+hook_en: "AI Feature Films Test the Limits of Model Consistency"
+hook_ko: "AI 특징 필름이 모델 일관성의 한계를 시험하다"
+tags: ["evaluation"]
 authors: []
 embedded: false
 health_flourishing: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "Build a Personal Brand to Help Employers Find You"
+title: "AI Feature Films Test the Limits of Model Consistency"
 source: "IEEE Spectrum (all topics)"
 source_lang: "en"
-source_url: "https://spectrum.ieee.org/personal-branding-for-engineers"
+source_url: "https://spectrum.ieee.org/ai-movie-seedance-sora-films"
 topic: "general-ai"
-date: "2026-11-18"
+date: "2026-12-09"
 thumb: null
-dedup_key: "https://spectrum.ieee.org/personal-branding-for-engineers"
+dedup_key: "https://spectrum.ieee.org/ai-movie-seedance-sora-films"
 ---

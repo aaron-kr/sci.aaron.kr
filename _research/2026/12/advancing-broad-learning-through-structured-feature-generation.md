@@ -1,7 +1,7 @@
 ---
 hook_en: "Advancing broad learning through structured feature generation"
 hook_ko: "구조화된 특징 생성을 통한 폭넓은 학습의 발전"
-tags: []
+tags: ["training-efficiency"]
 authors: ["Mario Mallea", "Àngela Nebot", "Francisco Mugica"]
 embedded: false
 health_flourishing: false

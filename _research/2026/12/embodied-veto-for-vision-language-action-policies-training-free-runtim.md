@@ -1,7 +1,7 @@
 ---
 hook_en: "Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews"
 hook_ko: "시각-언어-행동 정책에 대한 체화된 거부권: 저수준 궤적 미리보기를 통한 트레이닝 없는 런타임 서브태스 선택"
-tags: []
+tags: ["humanoids", "manipulation", "training-efficiency"]
 authors: ["Junn Jeh Tee", "Huqing Shen", "Chun Yuan"]
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "[Books] Robot Universe: From Automata to Physical AI Robots"
 hook_ko: "[Books] Robot Universe: From Automata to Physical AI Robots"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "An agentic system for automated evidence-grounded echocardiography interpretation"
 hook_ko: "자동화된 근거 기반 심초음파 해석을 위한 에이전트 시스템"
-tags: []
+tags: ["clinical", "reasoning"]
 authors: ["Hanwen Xu", "Patricia Xiao", "Xinyue Liang", "David Zhang", "Shin Lin", "Jay Pal", "Sheng Wang"]
 embedded: false
 health_flourishing: false

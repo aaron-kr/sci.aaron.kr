@@ -1,7 +1,7 @@
 ---
 hook_en: "Burro’s mobile robots finding new fields of work"
 hook_ko: "부로의 이동형 로봇이 새로운 일자리를 찾다"
-tags: []
+tags: ["humanoids", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

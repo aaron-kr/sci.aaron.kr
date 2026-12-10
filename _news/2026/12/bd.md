@@ -1,7 +1,7 @@
 ---
 hook_en: "US BD-Deliant Robotics to Collaborate on Robot Use in the Pharmacy Sector"
 hook_ko: "美 BD-딜리전트 로보틱스, 약국 분야 로봇 활용 협력"
-tags: []
+tags: ["humanoids", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

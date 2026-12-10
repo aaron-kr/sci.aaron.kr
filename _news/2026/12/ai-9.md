@@ -1,7 +1,7 @@
 ---
 hook_en: "Mei Anthropic raises concerns over physical AI safety…\"Text judgment and actual behavior are different\""
 hook_ko: "美 앤스로픽, 피지컬 AI 안전성 문제 제기…“텍스트 판단과 실제 행동은 달라”"
-tags: []
+tags: ["humanoids", "policy"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
-hook_en: "Will AI Coding Eat Video Game Engines?"
-hook_ko: "AI 코딩이 비디오 게임 엔진을 먹을까?"
-tags: ["vibe-coding", "industry"]
+hook_en: "New Data Center Demos an Energy-Saving Mode"
+hook_ko: "새 데이터 센터, 에너지 절약 모드 시연"
+tags: []
 authors: []
 embedded: false
 health_flourishing: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "Will AI Coding Eat Video Game Engines?"
+title: "New Data Center Demos an Energy-Saving Mode"
 source: "IEEE Spectrum (all topics)"
 source_lang: "en"
-source_url: "https://spectrum.ieee.org/epic-games-unreal-engine-ai"
+source_url: "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
 topic: "general-ai"
-date: "2026-11-18"
+date: "2026-12-09"
 thumb: null
-dedup_key: "https://spectrum.ieee.org/epic-games-unreal-engine-ai"
+dedup_key: "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
 ---
