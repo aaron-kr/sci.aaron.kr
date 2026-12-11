@@ -1,7 +1,7 @@
 ---
 hook_en: "DoorDash in the U.S. to Build Integrated Platform for Delivery Robots and Drones"
 hook_ko: "美 도어대시, 배송 로봇·드론 통합 운영 플랫폼 구축"
-tags: []
+tags: ["autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false

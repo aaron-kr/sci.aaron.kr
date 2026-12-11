@@ -1,7 +1,7 @@
 ---
 hook_en: "BigWave Robotics to Supply Humanoid Technology and Development Platform to Samsung Heavy Industries"
 hook_ko: "빅웨이브로보틱스, 삼성중공업에 휴머노이드 및 개발 플랫폼 공급"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics"
 hook_ko: "농업 로봇공학에서 가림 추론을 위한 기하학 인식 3D 씬 그래프"
-tags: []
+tags: ["humanoids", "reasoning"]
 authors: ["Aurora Rossi", "Rohit Menon", "Petra Mutzel", "Maren Bennewitz"]
 embedded: false
 health_flourishing: false

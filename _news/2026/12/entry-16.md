@@ -1,7 +1,7 @@
 ---
 hook_en: "Golden time for commercializing unmanned autonomous driving…Government and Industry Join Forces"
 hook_ko: "무인 자율주행 상용화 골든타임…정부‧업계 머리 맞대"
-tags: []
+tags: ["autonomous-driving", "policy", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

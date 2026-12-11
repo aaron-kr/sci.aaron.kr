@@ -1,7 +1,7 @@
 ---
 hook_en: "Neuralink controls robotic arm independently via brain signals…Support for Daily Life Independence of Patients with Paraplegia"
 hook_ko: "뉴럴링크, 뇌 신호로 로봇 팔 독립 제어…사지마비 환자 일상생활 자립 지원"
-tags: []
+tags: ["humanoids", "manipulation", "human-in-the-loop"]
 authors: []
 embedded: false
 health_flourishing: false

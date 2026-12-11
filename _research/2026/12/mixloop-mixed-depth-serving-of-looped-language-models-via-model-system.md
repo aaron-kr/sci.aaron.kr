@@ -1,7 +1,7 @@
 ---
 hook_en: "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design"
 hook_ko: "MixLoop: 모델 시스템 공동 설계를 통한 루프 언어 모델의 혼합 깊이 서비스"
-tags: []
+tags: ["training-efficiency"]
 authors: ["Yongjun He", "Boran Han", "Annan Yu", "Yu Huang", "Xiyuan Zhang", "Bernie Wang", "Shuai Zhang"]
 embedded: false
 health_flourishing: false

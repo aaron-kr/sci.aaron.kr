@@ -1,7 +1,7 @@
 ---
 hook_en: "U.S. company SafeWorld partners with Nvidia to strengthen robot safety testing"
 hook_ko: "美 세이프월드, 엔비디아와 손잡고 로봇 안전 테스트 강화"
-tags: []
+tags: ["humanoids", "benchmark"]
 authors: []
 embedded: false
 health_flourishing: false

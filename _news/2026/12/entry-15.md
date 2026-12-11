@@ -1,7 +1,7 @@
 ---
 hook_en: "Star Dynamics China launches a humanoid robot specialized in customer service"
 hook_ko: "中 스타다이나믹스, '고객 응대' 전문 휴머노이드 로봇 출시"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,6 +1,6 @@
 ---
-hook_en: "Systems and Software Outages Explained: Who or What Is Responsible?"
-hook_ko: "시스템 및 소프트웨어 장애 설명: 누가 또는 무엇이 책임이 있나요?"
+hook_en: "Airships and Satellites Square Off to Connect 6G Phones"
+hook_ko: "비행선과 위성이 6G 휴대폰 연결을 위해 맞붙다"
 tags: []
 authors: []
 embedded: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "Systems and Software Outages Explained: Who or What Is Responsible?"
+title: "Airships and Satellites Square Off to Connect 6G Phones"
 source: "IEEE Spectrum (all topics)"
 source_lang: "en"
-source_url: "https://spectrum.ieee.org/it-outage"
+source_url: "https://spectrum.ieee.org/direct-to-device-satellite-airship"
 topic: "general-ai"
-date: "2026-11-19"
+date: "2026-12-10"
 thumb: null
-dedup_key: "https://spectrum.ieee.org/it-outage"
+dedup_key: "https://spectrum.ieee.org/direct-to-device-satellite-airship"
 ---

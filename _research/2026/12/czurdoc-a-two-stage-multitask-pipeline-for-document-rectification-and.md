@@ -1,7 +1,7 @@
 ---
 hook_en: "CzurDoc: A Two-Stage Multitask Pipeline for Document Rectification and Mode-Conditioned Enhancement"
 hook_ko: "CzurDoc: 문서 보정 및 모드 조건 향상을 위한 2단계 멀티태스킹 파이프라인"
-tags: []
+tags: ["document-parsing", "dataset"]
 authors: ["Tianyu Huang", "Haowei Li", "Kaikai Pang", "Nannan Teng", "Zhiwei Wang", "Chunyu Xi", "Kang Zhou", "Baozhu Zou"]
 embedded: false
 health_flourishing: false

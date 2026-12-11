@@ -1,7 +1,7 @@
 ---
 hook_en: "Is the U.S. also imposing export controls on chips for Nvidia's robots…China's Humanoid Industry on Alert"
 hook_ko: "미국, 엔비디아 로봇용 칩도 수출통제하나…중국 휴머노이드 산업 ‘비상’"
-tags: []
+tags: ["humanoids", "policy"]
 authors: []
 embedded: false
 health_flourishing: false

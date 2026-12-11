@@ -1,7 +1,7 @@
 ---
 hook_en: "Information-Extraction Enhanced Retrieval-Augmented Generation for Input-Query Determination of Surgical Risk Calculation Tools"
 hook_ko: "수술 위험 계산 도구의 입력-쿼리 결정을 위한 정보 추출 기반 향상된 검색 보강 생성 기법"
-tags: []
+tags: ["clinical", "reasoning"]
 authors: ["Bo Yang", "Konosuke Temmei", "Shinji Takamune", "Rui Sugeta", "Miho Hashimoto", "Akinori Kuriyama", "Kengou Higashi", "Toshiharu Sassa", "Hideyuki Tanaka", "Sumihiro Shirai", "Hidehisa Soejima", "Koichi Nakao", "Shuhei Noyori", "Junko Watanabe", "Mieko Shimizu", "Keiichirou Okamoto", "Masahiro Kubo"]
 embedded: false
 health_flourishing: false

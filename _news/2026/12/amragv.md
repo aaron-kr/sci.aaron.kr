@@ -1,7 +1,7 @@
 ---
 hook_en: "U.S. expands regulations on robots from China to include AMR and AGV beyond humanoids"
 hook_ko: "미국, 중국산 로봇 규제 휴머노이드 넘어 AMR·AGV까지 확대"
-tags: []
+tags: ["humanoids", "autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false
