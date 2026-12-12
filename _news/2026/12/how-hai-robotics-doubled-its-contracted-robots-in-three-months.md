@@ -1,7 +1,7 @@
 ---
 hook_en: "How Hai Robotics doubled its contracted robots in three months"
 hook_ko: "하이 로보틱스가 3개월 만에 계약 로봇 수를 두 배로 늘린 방법은 무엇인가"
-tags: []
+tags: ["industry", "humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

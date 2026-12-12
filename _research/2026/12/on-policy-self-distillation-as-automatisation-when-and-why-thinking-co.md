@@ -1,7 +1,7 @@
 ---
 hook_en: "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models"
 hook_ko: "자동화를 위한 온정책 자기 증류: 사고가 추론 모델에서 언제, 왜 붕괴되는가"
-tags: []
+tags: ["reasoning", "training-efficiency"]
 authors: ["Tommaso Green", "Ava Batchkala", "Henry Conklin", "Seraphina Goldfarb-Tarrant"]
 embedded: false
 health_flourishing: false

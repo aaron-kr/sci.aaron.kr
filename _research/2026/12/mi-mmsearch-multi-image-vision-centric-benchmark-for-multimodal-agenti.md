@@ -1,7 +1,7 @@
 ---
 hook_en: "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search"
 hook_ko: "MI-MMSearch: 멀티모달 에이전트 검색을 위한 멀티 이미지 비전 중심 벤치마크"
-tags: []
+tags: ["benchmark", "multi-agent"]
 authors: ["Kartik Narayan", "Tian Cao", "Zhen Yang", "Peng Zhou", "Vishal M. Patel", "Lunbo Xu", "Xiaohui Tao", "Zhe Gan"]
 embedded: false
 health_flourishing: false

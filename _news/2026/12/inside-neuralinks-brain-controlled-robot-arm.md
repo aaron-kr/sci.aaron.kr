@@ -1,7 +1,7 @@
 ---
 hook_en: "Inside Neuralink’s brain-controlled robot arm"
 hook_ko: "뉴럴링크의 뇌 제어 로봇 팔 내부"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: []
 embedded: false
 health_flourishing: false

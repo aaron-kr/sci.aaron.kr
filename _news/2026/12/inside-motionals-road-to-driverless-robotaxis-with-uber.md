@@ -1,7 +1,7 @@
 ---
 hook_en: "Inside Motional’s road to driverless robotaxis with Uber"
 hook_ko: "우버와 함께하는 모셔널의 자율주행 로보택시 도입 과정 속으로"
-tags: []
+tags: ["autonomous-driving", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

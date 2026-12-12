@@ -1,7 +1,7 @@
 ---
 hook_en: "SoPhy: Physically Plausible Video Generation via Self-Distillation"
 hook_ko: "SoPhy: 자기 증류를 통한 물리적으로 타당한 영상 생성"
-tags: []
+tags: ["training-efficiency"]
 authors: ["Md Haider Zama", "David Romero", "Salman Khan", "Ivan Laptev", "Fabio Pizzati"]
 embedded: false
 health_flourishing: false

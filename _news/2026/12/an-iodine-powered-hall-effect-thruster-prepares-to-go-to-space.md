@@ -1,7 +1,7 @@
 ---
 hook_en: "An Iodine-Powered Hall-Effect Thruster Prepares to Go to Space"
 hook_ko: "요오드 동력 홀 효과 추진기가 우주로 출발할 준비를 마쳤다"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

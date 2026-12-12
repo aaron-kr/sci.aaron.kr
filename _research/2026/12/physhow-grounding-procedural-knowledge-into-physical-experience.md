@@ -1,7 +1,7 @@
 ---
 hook_en: "PhysHow: Grounding Procedural Knowledge into Physical Experience"
 hook_ko: "PhysHow: 절차적 지식을 신체 경험에 기반하기"
-tags: []
+tags: ["reasoning", "training-efficiency"]
 authors: ["Jieneng Chen", "Ruihong Shen", "Chengxin Qian", "Evans Han", "Haowen Zhou", "Sean Wu", "Joshua B. Tenenbaum", "Zhanpeng He", "James Zou", "Jiajun Wu"]
 embedded: false
 health_flourishing: false

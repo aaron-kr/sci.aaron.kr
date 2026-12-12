@@ -1,7 +1,7 @@
 ---
 hook_en: "OpenAI’s chief scientist: “We must establish a stopping point”"
 hook_ko: "OpenAI 수석 과학자: \"우리는 중단 지점을 정해야 합니다\""
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

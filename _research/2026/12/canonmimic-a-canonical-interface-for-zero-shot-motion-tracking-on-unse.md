@@ -1,7 +1,7 @@
 ---
 hook_en: "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids"
 hook_ko: "CanonMimic: 미지의 휴머노이드에 대한 제로샷 모션 트래킹을 위한 정규 인터페이스"
-tags: []
+tags: ["humanoids", "locomotion"]
 authors: ["Gaoxiang Zhao", "Geng Chen", "Lingjie Liu"]
 embedded: false
 health_flourishing: false

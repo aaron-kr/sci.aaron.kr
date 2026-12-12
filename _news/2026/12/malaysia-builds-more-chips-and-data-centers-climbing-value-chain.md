@@ -1,7 +1,7 @@
 ---
 hook_en: "Malaysia Builds More Chips and Data Centers, Climbing Value Chain"
 hook_ko: "말레이시아, 칩과 데이터 센터 확장하며 가치 사슬 상승 중"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

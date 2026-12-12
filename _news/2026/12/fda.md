@@ -1,7 +1,7 @@
 ---
 hook_en: "U.S. Medtronic receives FDA approval for the 'Hugo' surgical robot"
 hook_ko: "美 메드트로닉, ‘휴고’ 수술로봇로 FDA 승인"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: []
 embedded: false
 health_flourishing: false

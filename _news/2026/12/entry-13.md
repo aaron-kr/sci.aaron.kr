@@ -1,7 +1,7 @@
 ---
 hook_en: "U.S. Sunday Robotics conducts demonstration of home robot 'Memo' in ordinary households"
 hook_ko: "美 선데이 로보틱스, 일반 가정에서 가정용 로봇 '메모' 실증 수행"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

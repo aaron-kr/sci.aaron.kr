@@ -1,7 +1,7 @@
 ---
 hook_en: "MedHorizon-SAGE: Sampling Evidence Units and Grounding Answers for Long Medical Video Understanding"
 hook_ko: "MedHorizon-SAGE: 장시간 의료 영상 이해를 위한 샘플링 증거 단위와 근거 답변"
-tags: []
+tags: ["biomedical", "dataset", "evaluation"]
 authors: ["Bodong Du", "Bowen Liu", "Xinpeng Ding", "Xiaomeng Li"]
 embedded: false
 health_flourishing: false

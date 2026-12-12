@@ -1,7 +1,7 @@
 ---
 hook_en: "Microsoft president says AI models converse using \"language\" humans don't understand"
 hook_ko: "마이크로소프트 사장이 AI 모델이 인간이 이해하지 못하는 '언어'로 대화한다고 말했다"
-tags: []
+tags: ["reasoning"]
 authors: []
 embedded: false
 health_flourishing: false

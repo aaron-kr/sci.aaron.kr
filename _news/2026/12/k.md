@@ -1,7 +1,7 @@
 ---
 hook_en: "Korea Aerospace University to establish the 'K-Defense Aerospace Research Institute'… Former Defense Acquisition Program Administration Director Kang Eun-ho Appointed as First Director"
 hook_ko: "한국항공대, ‘K-방산 항공우주연구소’ 설립… 초대 소장에 강은호 전 방위사업청장"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

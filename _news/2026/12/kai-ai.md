@@ -1,7 +1,7 @@
 ---
 hook_en: "OnePredict conducts joint research with KAI and Seoul National University on aircraft failure prediction… Defense AI business expansion gains momentum"
 hook_ko: "원프레딕트, KAI·서울대와 항공기 고장 예측 공동연구… 방산 AI 사업 확대 본격화"
-tags: []
+tags: ["industry", "policy"]
 authors: []
 embedded: false
 health_flourishing: false

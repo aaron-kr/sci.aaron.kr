@@ -1,7 +1,7 @@
 ---
 hook_en: "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering"
 hook_ko: "DexReach: GPU 가속, 작업 기반 전신 그립 및 접촉 인지 모션 생성과 온라인 안전 필터링"
-tags: []
+tags: ["manipulation", "training-efficiency"]
 authors: ["Clinton Enwerem", "John S. Baras", "Calin Belta"]
 embedded: false
 health_flourishing: false
