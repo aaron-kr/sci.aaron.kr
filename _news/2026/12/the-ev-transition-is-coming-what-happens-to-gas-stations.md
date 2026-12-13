@@ -1,7 +1,7 @@
 ---
 hook_en: "The EV transition is coming. What happens to gas stations?"
 hook_ko: "전기차 전환이 다가오고 있습니다. 주유소는 어떻게 되나요?"
-tags: []
+tags: ["autonomous-driving", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

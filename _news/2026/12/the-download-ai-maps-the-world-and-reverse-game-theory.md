@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: AI maps the world, and reverse game theory"
 hook_ko: "다운로드: 인공지능이 세상을 지도화하며 역게임 이론을 구현하다"
-tags: []
+tags: ["reasoning", "evaluation"]
 authors: []
 embedded: false
 health_flourishing: false

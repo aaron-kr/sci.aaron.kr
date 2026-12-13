@@ -1,7 +1,7 @@
 ---
 hook_en: "The creator of Pokémon Go has built an AI model that mirrors the real world"
 hook_ko: "포켓몬 고의 창시자가 현실 세계를 그대로 반영하는 AI 모델을 개발했습니다"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

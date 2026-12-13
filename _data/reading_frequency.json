@@ -4,53 +4,6 @@
    "month_label": "Dec",
    "days": [
     {
-     "date": "2025-12-07",
-     "count": 0,
-     "level": 0,
-     "future": false
-    },
-    {
-     "date": "2025-12-08",
-     "count": 0,
-     "level": 0,
-     "future": false
-    },
-    {
-     "date": "2025-12-09",
-     "count": 0,
-     "level": 0,
-     "future": false
-    },
-    {
-     "date": "2025-12-10",
-     "count": 0,
-     "level": 0,
-     "future": false
-    },
-    {
-     "date": "2025-12-11",
-     "count": 0,
-     "level": 0,
-     "future": false
-    },
-    {
-     "date": "2025-12-12",
-     "count": 0,
-     "level": 0,
-     "future": false
-    },
-    {
-     "date": "2025-12-13",
-     "count": 0,
-     "level": 0,
-     "future": false
-    }
-   ]
-  },
-  {
-   "month_label": null,
-   "days": [
-    {
      "date": "2025-12-14",
      "count": 0,
      "level": 0,
@@ -2490,9 +2443,56 @@
      "future": false
     }
    ]
+  },
+  {
+   "month_label": null,
+   "days": [
+    {
+     "date": "2026-12-13",
+     "count": 0,
+     "level": 0,
+     "future": false
+    },
+    {
+     "date": "2026-12-14",
+     "count": 0,
+     "level": 0,
+     "future": true
+    },
+    {
+     "date": "2026-12-15",
+     "count": 0,
+     "level": 0,
+     "future": true
+    },
+    {
+     "date": "2026-12-16",
+     "count": 0,
+     "level": 0,
+     "future": true
+    },
+    {
+     "date": "2026-12-17",
+     "count": 0,
+     "level": 0,
+     "future": true
+    },
+    {
+     "date": "2026-12-18",
+     "count": 0,
+     "level": 0,
+     "future": true
+    },
+    {
+     "date": "2026-12-19",
+     "count": 0,
+     "level": 0,
+     "future": true
+    }
+   ]
   }
  ],
  "total": 0,
  "streak": 0,
- "generated": "2026-12-12"
+ "generated": "2026-12-13"
 }

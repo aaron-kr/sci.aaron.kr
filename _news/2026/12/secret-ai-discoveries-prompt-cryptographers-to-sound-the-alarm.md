@@ -1,7 +1,7 @@
 ---
 hook_en: "Secret AI Discoveries Prompt Cryptographers to Sound the Alarm"
 hook_ko: "비밀스러운 AI 발견, 암호학자들에 경고음 켜게 하다"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

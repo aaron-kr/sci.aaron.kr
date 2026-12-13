@@ -1,7 +1,7 @@
 ---
 hook_en: "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks"
 hook_ko: "OmniPathBench: 시각 모달리티와 임상 과제 전반에 걸친 병리학 MLLM 종합 벤치마크"
-tags: []
+tags: ["benchmark", "biomedical", "clinical"]
 authors: ["Xinheng Lyu", "Wenting Chen", "Junjie Zhou", "Meidan Ding", "Le Lu", "Sen Yang", "Xiangjian He", "Linlin Shen"]
 embedded: false
 health_flourishing: false

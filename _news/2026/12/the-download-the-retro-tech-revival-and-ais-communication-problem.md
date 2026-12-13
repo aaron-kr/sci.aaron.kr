@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: The retro tech revival and AI’s communication problem"
 hook_ko: "다운로드: 복고 기술의 부활과 인공지능의 소통 문제"
-tags: []
+tags: ["ai-education"]
 authors: []
 embedded: false
 health_flourishing: false

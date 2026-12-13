@@ -1,7 +1,7 @@
 ---
 hook_en: "Russia Wants to Protect Its Data Centers from Drone Attacks"
 hook_ko: "러시아, 드론 공격으로부터 데이터 센터 보호 원해"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

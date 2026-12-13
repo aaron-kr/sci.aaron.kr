@@ -1,7 +1,7 @@
 ---
 hook_en: "The hidden data problem holding back physical AI"
 hook_ko: "물리적 AI를 가로막는 숨겨진 데이터 문제"
-tags: []
+tags: ["training-efficiency", "benchmark"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: OpenAI’s chief scientist has an AI slowdown plan"
 hook_ko: "다운로드: OpenAI 수석 과학자가 AI 속도 저하 계획을 발표했습니다"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

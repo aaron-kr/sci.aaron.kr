@@ -1,7 +1,7 @@
 ---
 hook_en: "Airships and Satellites Square Off to Connect 6G Phones"
 hook_ko: "비행선과 위성이 6G 휴대폰 연결을 위해 맞붙다"
-tags: []
+tags: ["autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false

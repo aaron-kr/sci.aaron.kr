@@ -1,7 +1,7 @@
 ---
 hook_en: "NavOCR: A Dataset Generator for Navigation-Relevant Text Detection in Mobile Robots"
 hook_ko: "NavOCR: 모바일 로봇의 내비게이션 관련 텍스트 인식을 위한 데이터셋 생성기"
-tags: []
+tags: ["navigation", "ocr", "dataset"]
 authors: ["Chaehyeuk Lee", "Sehyeon Yoon", "Sooyong Shin", "Youngsun Je", "Jinmyoung Lee", "Seula Lee", "Tu Vo", "Sheir A. Zaheer", "Chan Y. Park"]
 embedded: false
 health_flourishing: false

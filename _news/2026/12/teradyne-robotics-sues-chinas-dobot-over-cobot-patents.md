@@ -1,7 +1,7 @@
 ---
 hook_en: "Teradyne Robotics sues China’s Dobot over cobot patents"
 hook_ko: "테라다인 로보틱스, 협동로봇 특허를 놓고 중국 도봇을 고소하다"
-tags: []
+tags: ["humanoids", "policy"]
 authors: []
 embedded: false
 health_flourishing: false

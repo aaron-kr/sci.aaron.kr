@@ -1,7 +1,7 @@
 ---
 hook_en: "Robotics Summit 2027 opens call for speakers"
 hook_ko: "로보틱스 서밋 2027, 연사 모집 시작"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

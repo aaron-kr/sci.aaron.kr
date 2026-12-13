@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: An AI doomsday forecast and the end of gas stations"
 hook_ko: "다운로드: 인공지능 종말 예측과 주유소의 종말"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

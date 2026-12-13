@@ -1,7 +1,7 @@
 ---
 hook_en: "New Data Center Demos an Energy-Saving Mode"
 hook_ko: "새 데이터 센터, 에너지 절약 모드 시연"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

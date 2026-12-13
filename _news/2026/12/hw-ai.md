@@ -1,7 +1,7 @@
 ---
 hook_en: "In-Art Robotics adopts SimScale Engineering AI for autonomous vehicle hardware verification"
 hook_ko: "印 아티 로보틱스, 자율주행차 HW 검증에 심스케일 엔지니어링 AI 도입"
-tags: []
+tags: ["autonomous-driving", "evaluation"]
 authors: []
 embedded: false
 health_flourishing: false
