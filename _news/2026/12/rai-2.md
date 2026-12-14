@@ -1,7 +1,7 @@
 ---
 hook_en: "US RAI Labs Develop Mountain-Biking Dual-Wheeled Robot…Challenge of Autonomous Driving on an Unpaved Mountain Road"
 hook_ko: "美 RAI 연구소, 산악자전거형 2륜 로봇 개발…비포장 산길 자율주행 도전"
-tags: []
+tags: ["humanoids", "locomotion", "autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false

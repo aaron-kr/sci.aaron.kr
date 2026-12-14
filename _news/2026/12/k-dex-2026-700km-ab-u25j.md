@@ -1,7 +1,7 @@
 ---
 hook_en: "Airability unveils the 700 km/h interceptor 'AB-U25J' at 'K-DEX 2026'"
 hook_ko: "에어빌리티, 'K-DEX 2026'서 시속 700km 요격기 'AB-U25J' 공개"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false
