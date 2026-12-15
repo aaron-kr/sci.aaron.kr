@@ -1,7 +1,7 @@
 ---
 hook_en: "Mirae Asset Securities: \"Clo봇 to Transition into a Comprehensive Robot Solutions Company\""
 hook_ko: "미래에셋證 “클로봇, 종합 로봇 솔루션 기업으로 전환”"
-tags: []
+tags: ["humanoids", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

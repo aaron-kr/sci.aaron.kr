@@ -1,7 +1,7 @@
 ---
 hook_en: "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs"
 hook_ko: "초차분 신경 연산자: 비선형 편미분방정식에는 Bony를 사용하는 것이 더 낫다"
-tags: []
+tags: ["reasoning"]
 authors: ["Daniel Sanchez", "Tolga Birdal", "Stefanos Zafeiriou", "Simone Foti", "Massimiliano Esposito"]
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "KoYoung Technology Earns Top A Rating in Global Environmental Information Disclosure Evaluation CDP"
 hook_ko: "고영테크놀러지, 글로벌 환경정보 공개 평가 CDP 최고 등급 A 획득"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false
