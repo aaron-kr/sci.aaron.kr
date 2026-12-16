@@ -1,7 +1,7 @@
 ---
 hook_en: "dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows"
 hook_ko: "dMRI-Agent: 계산 확산 MRI 작업 흐름 자동화를 위한 LLM 기반 지능형 에이전트"
-tags: []
+tags: ["automation", "biomedical"]
 authors: ["Wei Zhang", "Chengjin Li", "Guanlin Huang", "Yui Lo", "Ye Wu", "Li Yin", "Yuqian Chen", "Fan Zhang"]
 embedded: false
 health_flourishing: false

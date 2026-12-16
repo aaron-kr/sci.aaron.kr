@@ -1,7 +1,7 @@
 ---
 hook_en: "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?"
 hook_ko: "미니 프런티어 연구소: 에이전트가 AI 연구를 자동화하고 언어 모델을 처음부터 학습시킬 수 있을까?"
-tags: []
+tags: ["reasoning", "benchmark"]
 authors: ["Jiacheng Zhu", "Yuxiang Wei", "Fred Zhang", "Kilian Lieret", "John Yang", "Yichuan Wang", "Zhifei Li", "Andy Su", "Dinghuai Zhang", "Pengcheng Yin", "Yi Zhang", "Yining Yang", "Chao Zhou", "Chen Liang", "JX Lin", "Joseph E. Gonzalez", "Matei Zaharia", "Tri Dao", "Naila Murray", "Luke Zettlemoyer", "Tianhe Yu", "Zhiqing Sun", "Madian Khabsa", "Siqi Zuo", "Rui Hou"]
 embedded: false
 health_flourishing: false

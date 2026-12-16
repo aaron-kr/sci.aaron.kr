@@ -1,7 +1,7 @@
 ---
 hook_en: "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation"
 hook_ko: "PRIORA: 범용 로봇 조작을 위한 다중 모달 추론과 학습된 행동 사전 지식 통합"
-tags: []
+tags: ["humanoids", "manipulation", "reasoning"]
 authors: ["Yuanzhe Ni", "Zhangzheng Tu", "Yao Mu"]
 embedded: false
 health_flourishing: false
