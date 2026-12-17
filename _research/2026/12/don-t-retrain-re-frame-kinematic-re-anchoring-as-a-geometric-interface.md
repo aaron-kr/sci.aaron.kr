@@ -1,7 +1,7 @@
 ---
 hook_en: "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs"
 hook_ko: "재학습하지 말고, 재구성하라: 얼어붙은 VLA의 공간 일반화를 위한 기하학적 인터페이스로서의 운동학적 재고정"
-tags: []
+tags: ["manipulation", "training-efficiency"]
 authors: ["Wenxuan Hu", "Zhiguo Zeng"]
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning"
 hook_ko: "그래프 기반 표현과 다중 에이전트 강화학습을 활용한 상호작용 인지 운전 행동 모델링"
-tags: []
+tags: ["autonomous-driving", "multi-agent"]
 authors: ["Fabian Konstantinidis", "Moritz Sackmann", "Ulrich Hofmann", "Christoph Stiller"]
 embedded: false
 health_flourishing: false

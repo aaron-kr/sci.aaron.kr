@@ -1,7 +1,7 @@
 ---
 hook_en: "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
 hook_ko: "RoboRSIBench: 구현된 에이전트의 재귀적 자기 개선 벤치마킹"
-tags: []
+tags: ["humanoids", "benchmark"]
 authors: ["Weiye Hu", "Baijun Chen", "Zhangzheng Tu", "Chen Jing", "Zeming Yang", "Zihuan Peng", "Zanxin Chen", "Yuhao Wang", "Shengfang Zhai", "Zihan Yang", "Jiaheng Zhang", "Mingyu Ding", "Weinan Zhang", "Xiaokang Yang", "Yao Mu"]
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter"
 hook_ko: "GUI 에이전트를 위한 스크린샷 메모리와 텍스트 메모리 중 어느 것이 좋을까? 공개 벤치마크는 픽셀이 중요할 때 거의 테스트하지 않습니다"
-tags: []
+tags: ["benchmark", "evaluation"]
 authors: ["Jiaxuan Luo", "Xiangxi Shi", "Yingxin Jia", "Wenqi Zheng", "Yuanyuan Tan", "Fiona Gu"]
 embedded: false
 health_flourishing: false

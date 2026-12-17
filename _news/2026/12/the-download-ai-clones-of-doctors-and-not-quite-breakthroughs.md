@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: AI clones of doctors and not-quite-breakthroughs"
 hook_ko: "다운로드: 의사의 AI 복제체와 완전히 획기적이지 않은 것들"
-tags: []
+tags: ["clinical", "ai-education"]
 authors: []
 embedded: false
 health_flourishing: false

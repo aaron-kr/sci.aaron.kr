@@ -1,7 +1,7 @@
 ---
 hook_en: "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions"
 hook_ko: "트랙 앤 필드 훈련: 고휘도 LHC 환경에서 머신러닝 기반 트랙 탐지기의 벤치마크"
-tags: []
+tags: ["benchmark", "dataset"]
 authors: ["Benjamin Huth", "Daniel Murnane"]
 embedded: false
 health_flourishing: false

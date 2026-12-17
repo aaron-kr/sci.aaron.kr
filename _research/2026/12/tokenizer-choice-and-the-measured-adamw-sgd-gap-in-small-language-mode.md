@@ -1,7 +1,7 @@
 ---
 hook_en: "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models"
 hook_ko: "소형 언어 모델에서 토크나이저 선택과 측정된 AdamW--SGD 격차"
-tags: []
+tags: ["training-efficiency"]
 authors: ["Anastasiia Barkina", "Arsenii Varaksin", "Dmitrii Koptev", "Dmitrii Rovnyago", "Vitalii Antipovich"]
 embedded: false
 health_flourishing: false

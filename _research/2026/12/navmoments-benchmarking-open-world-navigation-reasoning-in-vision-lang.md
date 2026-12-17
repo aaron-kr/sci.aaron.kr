@@ -1,7 +1,7 @@
 ---
 hook_en: "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models"
 hook_ko: "내비모먼트: 시각-언어 모델에서 오픈 월드 내비게이션 추론 벤치마킹"
-tags: []
+tags: ["navigation", "benchmark", "reasoning"]
 authors: ["Zeyu Jiang", "Xinhao Liu", "Yubin Kuang", "Yunsheng Tian", "Jiayuan Mao", "Jitendra Malik", "Chen Feng"]
 embedded: false
 health_flourishing: false
