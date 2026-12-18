@@ -1,7 +1,7 @@
 ---
 hook_en: "Bots have taken over the internet. The data confirms it"
 hook_ko: "봇이 인터넷을 장악했습니다. 데이터가 이를 확인합니다"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

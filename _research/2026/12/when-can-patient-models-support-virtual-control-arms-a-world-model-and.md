@@ -1,7 +1,7 @@
 ---
 hook_en: "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials"
 hook_ko: "환자 모델이 가상 컨트롤 암을 지원할 수 있는 시기는 언제인가요? 72건의 종양학 임상시험에 대한 세계 모델과 임상 언어 모델"
-tags: []
+tags: ["clinical", "reasoning"]
 authors: ["Yunlong Wang", "David Ka-Wai Yung", "Jay Nanavati", "Xinyan Li", "Raja Shankar", "Arpit Rajauria", "Habib Latifizadeh", "Qiuling Yang"]
 embedded: false
 health_flourishing: false

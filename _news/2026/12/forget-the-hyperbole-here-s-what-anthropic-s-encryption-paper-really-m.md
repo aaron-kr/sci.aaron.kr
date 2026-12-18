@@ -1,7 +1,7 @@
 ---
 hook_en: "Forget the hyperbole. Here's what Anthropic's encryption paper really means."
 hook_ko: "과장은 잊어버리세요. Anthropic의 암호화 논문이 진짜로 의미하는 바는 무엇일까요."
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

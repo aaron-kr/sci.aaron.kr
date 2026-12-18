@@ -1,7 +1,7 @@
 ---
 hook_en: "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors"
 hook_ko: "TARSBOT이 체현 인공지능을 시연 단계에서 공장 현장으로 어떻게 옮기고 있는가"
-tags: []
+tags: ["humanoids", "manipulation", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

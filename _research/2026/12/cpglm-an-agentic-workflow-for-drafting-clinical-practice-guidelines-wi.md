@@ -1,7 +1,7 @@
 ---
 hook_en: "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context"
 hook_ko: "CPGLM: 최소한의 중요 차이 맥락에서 임상 진료 지침 초안을 작성하기 위한 에이전트 워크플로"
-tags: []
+tags: ["clinical", "reasoning"]
 authors: ["Xuan Zhong Feng", "Keying Lyu", "Anas H. Alzahrani"]
 embedded: false
 health_flourishing: false

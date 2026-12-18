@@ -1,7 +1,7 @@
 ---
 hook_en: "UNTRI of China Releases Humanoid Robot Skill Library"
 hook_ko: "中 유니트리, 휴머노이드 로봇 스킬 라이브러리 공개"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

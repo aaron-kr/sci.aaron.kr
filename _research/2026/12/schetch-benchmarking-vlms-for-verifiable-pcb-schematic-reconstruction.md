@@ -1,7 +1,7 @@
 ---
 hook_en: "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images"
 hook_ko: "SCHetch: 이미지로부터 검증 가능한 PCB 회로도 재구성을 위한 VLM 벤치마킹"
-tags: []
+tags: ["benchmark", "dataset"]
 authors: ["Qinpei Luo", "Ruichun Ma", "Xinyu Zhang", "Lili Qiu"]
 embedded: false
 health_flourishing: false
