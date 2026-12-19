@@ -1,7 +1,7 @@
 ---
 hook_en: "The Backside of Future Chips Will Do More Than Deliver Power"
 hook_ko: "미래 칩의 뒷면은 단순히 전력을 전달하는 것 이상의 역할을 할 것입니다"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

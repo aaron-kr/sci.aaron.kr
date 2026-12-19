@@ -1,7 +1,7 @@
 ---
 hook_en: "[6th Defense Robotics Society Conference] Keynote Speech - Professor Cho Gyu-jin, Seoul National University, \"Robot Competitiveness in the Era of Physical AI Comes from the Flywheel Driven by the Field, People, and Institutions\""
 hook_ko: "[제6회 국방로봇학회 학술대회] 기조강연-조규진 서울대 교수, “피지컬 AI 시대 로봇 경쟁력, 현장·사람·제도가 돌리는 플라이휠에서 나온다”"
-tags: []
+tags: ["humanoids", "policy"]
 authors: []
 embedded: false
 health_flourishing: false

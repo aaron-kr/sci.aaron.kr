@@ -1,7 +1,7 @@
 ---
 hook_en: "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative"
 hook_ko: "NeuralBoneReg에서 훈련-시드 민감도: 훈련-자유 거리-그리드 대안"
-tags: []
+tags: ["training-efficiency"]
 authors: ["Hamed Amini", "Shohreh Kasaei"]
 embedded: false
 health_flourishing: false
