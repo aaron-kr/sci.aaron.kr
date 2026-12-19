@@ -1,7 +1,7 @@
 ---
 hook_en: "The shocking methane math of the data center boom"
 hook_ko: "데이터 센터 붐의 충격적인 메탄 수치 계산"
-tags: []
+tags: ["industry"]
 authors: []
 embedded: false
 health_flourishing: false

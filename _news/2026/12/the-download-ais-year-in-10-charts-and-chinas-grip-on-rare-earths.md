@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: AI’s year in 10 charts and China’s grip on rare earths"
 hook_ko: "다운로드: AI의 10년 차트와 중국의 희토류 장악 상황"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies"
 hook_ko: "더 안전한 정책을 위한 DangerWorld: 안전이 중요한 자율주행 정책을 위한 세계 모델 학습"
-tags: []
+tags: ["autonomous-driving", "safety"]
 authors: ["Shuhong Zheng", "Sushant Veer", "Thomas Tian", "Han Qi", "Yulong Cao", "Chaowei Xiao", "Yan Wang", "Igor Gilitschenski", "Boris Ivanovic", "Marco Pavone", "Xinshuo Weng"]
 embedded: false
 health_flourishing: false

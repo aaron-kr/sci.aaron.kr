@@ -1,7 +1,7 @@
 ---
 hook_en: "TrialCopilot: An agentic AI system for target trial emulation using real-world data"
 hook_ko: "트라이얼코파일럿: 실제 데이터를 활용한 타깃 트라이얼 에뮬레이션용 에이전트형 AI 시스템"
-tags: []
+tags: ["clinical", "ai-education"]
 authors: ["Jonas Schröder", "Jonas Schweisthal", "Philip Heesen", "Martin Bendszus", "Stefan Feuerriegel"]
 embedded: false
 health_flourishing: false

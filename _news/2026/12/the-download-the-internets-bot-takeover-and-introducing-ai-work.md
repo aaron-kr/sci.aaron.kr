@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: The internet’s bot takeover and introducing AI @ Work"
 hook_ko: "다운로드: 인터넷의 봇 장악과 AI@Work 도입"
-tags: []
+tags: ["policy", "ai-education"]
 authors: []
 embedded: false
 health_flourishing: false

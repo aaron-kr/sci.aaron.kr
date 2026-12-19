@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: Nvidia’s chip smuggling admission and the noise hurting animals"
 hook_ko: "다운로드: 엔비디아의 칩 밀수 인정과 소음이 동물들에게 미치는 영향"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "When Segmentation Shapes Explanation: A Preliminary Study of LIME Reliability in Administrative Document Image Classification"
 hook_ko: "분할 형태가 언제 설명: 행정 문서 이미지 분류에서 LIME 신뢰성에 관한 예비 연구"
-tags: []
+tags: ["document-parsing", "evaluation"]
 authors: ["Quentin Telnoff", "Emanuela Boros", "Mickael Coustaty", "Robin Jarry", "Fabrice Crohas", "Antoine Doucet"]
 embedded: false
 health_flourishing: false

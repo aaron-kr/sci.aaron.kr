@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan"
 hook_ko: "다운로드: AI의 체외수정 도박과 엔비디아의 밀수 방지 계획"
-tags: []
+tags: ["policy", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

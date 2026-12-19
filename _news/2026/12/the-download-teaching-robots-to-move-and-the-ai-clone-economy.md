@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: Teaching robots to move and the AI clone economy"
 hook_ko: "다운로드: 로봇의 움직임 교육과 AI 클론 경제"
-tags: []
+tags: ["humanoids", "locomotion"]
 authors: []
 embedded: false
 health_flourishing: false

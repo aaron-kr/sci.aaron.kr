@@ -1,7 +1,7 @@
 ---
 hook_en: "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures"
 hook_ko: "공동 임베딩 예측 아키텍처에서의 자기-스파르싱 표현"
-tags: []
+tags: ["training-efficiency"]
 authors: ["Shravan Venkatraman", "Abdelrahman Shaker", "Rao Muhammad Anwer", "Salman Khan", "Fahad Khan"]
 embedded: false
 health_flourishing: false

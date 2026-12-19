@@ -1,7 +1,7 @@
 ---
 hook_en: "The Solution to AI Slop Code May Be Formal Verification"
 hook_ko: "AI 슬롭 코드 문제의 해결책은 형식 검증일 수 있다"
-tags: []
+tags: ["training-efficiency"]
 authors: []
 embedded: false
 health_flourishing: false
