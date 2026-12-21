@@ -1,7 +1,7 @@
 ---
 hook_en: "Video Friday: All Terrain Quadruped Rocks Arms"
 hook_ko: "금요일 영상: 전지형 쿼드로페드 암스"
-tags: []
+tags: ["humanoids", "locomotion"]
 authors: []
 embedded: false
 health_flourishing: false

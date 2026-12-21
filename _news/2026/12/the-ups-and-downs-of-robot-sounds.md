@@ -1,7 +1,7 @@
 ---
 hook_en: "The Ups and Downs of Robot Sounds"
 hook_ko: "로봇 소리의 기복"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning"
 hook_ko: "MEO-WM: 더 나은 제로샷 로봇 계획을 위한 다중 시점 효율 지향 세계 모델"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: ["Yiwei Lyu", "Stefano Ambrogio", "Ziyun Li", "Anxhelo Diko", "Honglak Lee", "Todd C. Hollon", "Chiao Liu", "Barbara De Salvo", "Jieyu Lin"]
 embedded: false
 health_flourishing: false

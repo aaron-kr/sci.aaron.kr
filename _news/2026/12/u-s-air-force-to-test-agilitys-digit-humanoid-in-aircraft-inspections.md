@@ -1,7 +1,7 @@
 ---
 hook_en: "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections"
 hook_ko: "미 공군, 항공기 점검에 Agility의 디지트 휴머노이드 시험 운용 예정"
-tags: []
+tags: ["humanoids", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

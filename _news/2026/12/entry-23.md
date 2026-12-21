@@ -1,7 +1,7 @@
 ---
 hook_en: "China's humanoid marathon next year is likely to exclude 'remote control'"
 hook_ko: "내년 中 휴머노이드 마라톤, '원격 제어' 배제 유력"
-tags: []
+tags: ["humanoids", "locomotion"]
 authors: []
 embedded: false
 health_flourishing: false
