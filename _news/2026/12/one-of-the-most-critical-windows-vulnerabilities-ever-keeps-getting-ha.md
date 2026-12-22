@@ -1,7 +1,7 @@
 ---
 hook_en: "One of the most critical Windows vulnerabilities ever keeps getting hammered"
 hook_ko: "역대 가장 심각한 윈도우 취약점 중 하나가 계속해서 공격받고 있습니다"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Joint Discrete Diffusion"
 hook_ko: "공동 이산 확산"
-tags: []
+tags: ["reasoning"]
 authors: ["Andreas Bjerregaard", "Ole Winther"]
 embedded: false
 health_flourishing: false

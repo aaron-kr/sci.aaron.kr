@@ -1,7 +1,7 @@
 ---
 hook_en: "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI"
 hook_ko: "BrainTRACE v2: 다중 질환, 종단 뇌 MRI를 활용한 시각-언어 모델 및 도구 사용 에이전트 벤치마킹"
-tags: []
+tags: ["benchmark", "dataset", "biomedical"]
 authors: ["Qizhen Lan", "Hang Zhang", "Xiangchen Guan", "Jingwei Duan", "Yao Zhao", "Mengchen Fan", "Ruiqi Chen", "Shuheng Cao", "Xi Xiao", "Liang He", "Yanshan Wang", "Xiaoqian Jiang"]
 embedded: false
 health_flourishing: false
