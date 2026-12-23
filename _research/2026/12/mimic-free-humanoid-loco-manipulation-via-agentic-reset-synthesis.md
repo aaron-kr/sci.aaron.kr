@@ -1,7 +1,7 @@
 ---
 hook_en: "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis"
 hook_ko: "에이전트 리셋 합성을 통한 모사 없는 휴머노이드 로코-매니퓰레이션"
-tags: []
+tags: ["humanoids", "manipulation", "locomotion"]
 authors: ["Yifan Lin", "Bowen Li", "Ziyong Ma", "Patrick Yin", "Wenshan Wang", "Sebastian Scherer"]
 embedded: false
 health_flourishing: false

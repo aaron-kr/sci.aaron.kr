@@ -1,6 +1,6 @@
 ---
-hook_en: "The Inventor of the Erector Set Believed Toys Were Transformative"
-hook_ko: "인벤토어 세트의 발명가는 장난감이 변화를 가져온다고 믿었습니다"
+hook_en: "AI’s Next New Thing Could Be an Old Idea"
+hook_ko: "AI의 다음 혁신은 오래된 아이디어일 수도 있다"
 tags: []
 authors: []
 embedded: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "The Inventor of the Erector Set Believed Toys Were Transformative"
+title: "AI’s Next New Thing Could Be an Old Idea"
 source: "IEEE Spectrum (all topics)"
 source_lang: "en"
-source_url: "https://spectrum.ieee.org/erector-set-inventor"
+source_url: "https://spectrum.ieee.org/recurrent-neural-network"
 topic: "general-ai"
-date: "2026-12-01"
+date: "2026-12-22"
 thumb: null
-dedup_key: "https://spectrum.ieee.org/erector-set-inventor"
+dedup_key: "https://spectrum.ieee.org/recurrent-neural-network"
 ---

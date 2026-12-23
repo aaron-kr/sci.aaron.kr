@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: AI’s hidden methane problem and our hunt for young innovators"
 hook_ko: "다운로드: AI의 숨겨진 메탄 문제와 젊은 혁신가들을 찾아서"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

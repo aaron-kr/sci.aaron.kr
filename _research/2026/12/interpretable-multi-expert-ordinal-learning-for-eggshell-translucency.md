@@ -1,7 +1,7 @@
 ---
 hook_en: "Interpretable Multi-Expert Ordinal Learning for Eggshell Translucency Assessment"
 hook_ko: "계란 껍질 투명도 평가를 위한 해석 가능한 다전문가 서열 학습"
-tags: []
+tags: ["benchmark", "evaluation"]
 authors: ["Bishal Adhikari", "Emma Lovell", "Leticia Orellana", "Kenneth Macklin", "Duarte Neves", "Jessica Drewry", "Dong Chen"]
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "pricu: a Python interface to harmonized intensive care data"
 hook_ko: "pricu: 통합된 중환자 치료 데이터를 위한 파이썬 인터페이스"
-tags: []
+tags: ["dataset", "clinical"]
 authors: ["Manuel Burger", "Gunnar Rätsch"]
 embedded: false
 health_flourishing: false
