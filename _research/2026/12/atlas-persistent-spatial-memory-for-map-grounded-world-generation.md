@@ -1,7 +1,7 @@
 ---
 hook_en: "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"
 hook_ko: "아틀라스: 지도 기반 세계 생성을 위한 지속적인 공간 메모리"
-tags: []
+tags: ["navigation", "benchmark"]
 authors: ["Alexander Pondaven", "Jenny Seidenschwarz", "Sirish Srinivasan", "Philip Torr", "Jeffrey Hawke", "Fabio Pizzati", "Jesse Allardice"]
 embedded: false
 health_flourishing: false

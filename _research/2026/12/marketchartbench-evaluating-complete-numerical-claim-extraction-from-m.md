@@ -1,7 +1,7 @@
 ---
 hook_en: "MarketChartBench: Evaluating Complete Numerical Claim Extraction from Market Reports"
 hook_ko: "MarketChartBench: 시장 보고서에서 완전한 수치형 클레임 추출 평가하기"
-tags: []
+tags: ["benchmark", "document-parsing"]
 authors: ["Oravee Smithiphol", "Tanwa Arpornthip"]
 embedded: false
 health_flourishing: false

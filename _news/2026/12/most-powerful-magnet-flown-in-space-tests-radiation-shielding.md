@@ -1,7 +1,7 @@
 ---
 hook_en: "Most Powerful Magnet Flown in Space Tests Radiation Shielding"
 hook_ko: "우주에서 비행한 가장 강력한 자석이 방사선 차폐를 시험하다"
-tags: []
+tags: ["benchmark"]
 authors: []
 embedded: false
 health_flourishing: false

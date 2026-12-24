@@ -1,7 +1,7 @@
 ---
 hook_en: "Can MLLMs Read What Humans Can? Benchmarking Human-Aligned Chinese Text Recovery in AI-Generated Visual Content"
 hook_ko: "MLLM이 인간이 읽을 수 있는 것을 읽을 수 있을까? AI 생성 시각 콘텐츠에서 인간 수준의 중국어 텍스트 복원 성능 벤치마킹"
-tags: []
+tags: ["benchmark", "ocr"]
 authors: ["Tian Lan", "Qingquan Qiu", "Chenxi Zhou", "Jiang Li"]
 embedded: false
 health_flourishing: false

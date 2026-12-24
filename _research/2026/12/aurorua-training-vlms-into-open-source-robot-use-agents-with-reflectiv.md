@@ -1,7 +1,7 @@
 ---
 hook_en: "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning"
 hook_ko: "AuroRUA: 반사적 미세조정을 통한 오픈소스 로봇 활용 에이전트용 VLM 훈련"
-tags: []
+tags: ["humanoids", "manipulation", "training-efficiency"]
 authors: ["Rui Li", "Zexin He", "Chengkai Jin", "Zhi Hou", "Xingang Pan"]
 embedded: false
 health_flourishing: false

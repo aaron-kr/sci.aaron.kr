@@ -1,7 +1,7 @@
 ---
-hook_en: "Mercedes Takes on Tesla’s Full Self Driving"
-hook_ko: "메르세데스, 테슬라의 완전 자율주행 도전에 나서다"
-tags: ["autonomous-driving", "industry"]
+hook_en: "Guarding the Planet from Solar Storms"
+hook_ko: "태양 폭풍으로부터 지구를 지키다"
+tags: []
 authors: []
 embedded: false
 health_flourishing: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "Mercedes Takes on Tesla’s Full Self Driving"
+title: "Guarding the Planet from Solar Storms"
 source: "IEEE Spectrum (all topics)"
 source_lang: "en"
-source_url: "https://spectrum.ieee.org/mercedes-self-driving"
+source_url: "https://spectrum.ieee.org/guarding-from-solar-storms"
 topic: "general-ai"
-date: "2026-12-02"
+date: "2026-12-23"
 thumb: null
-dedup_key: "https://spectrum.ieee.org/mercedes-self-driving"
+dedup_key: "https://spectrum.ieee.org/guarding-from-solar-storms"
 ---

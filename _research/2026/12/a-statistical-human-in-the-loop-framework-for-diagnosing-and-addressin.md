@@ -1,7 +1,7 @@
 ---
 hook_en: "A Statistical Human-in-the-Loop Framework for Diagnosing and Addressing Performance Drift of Clinical AI Models"
 hook_ko: "임상 AI 모델의 성능 저하를 진단하고 해결하기 위한 통계적 휴먼 인 더 루프 프레임워크"
-tags: []
+tags: ["clinical", "human-in-the-loop", "evaluation"]
 authors: ["Marianna V. Elia", "Harvineet Singh", "Andrew M. Bishara", "Madeline Holt", "Siyu Zhou", "Julian C. Hong", "Jean Feng"]
 embedded: false
 health_flourishing: false
