@@ -1,7 +1,7 @@
 ---
 hook_en: "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation"
 hook_ko: "FARM: 에이전트 추론과 CPU 공동 할당을 통한 비용 효율적인 컴파일러 버그 탐지"
-tags: []
+tags: ["reasoning", "training-efficiency"]
 authors: ["Zhiyang Chen", "Fan Long", "Zhendong Su"]
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots"
 hook_ko: "시몬의 말을 따라라: 휴머노이드 로봇을 위한 에이전트 기반 자기 개선 모션 합성"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: ["Runpei Dong", "Xialin He", "Saurabh Gupta", "C. Karen Liu"]
 embedded: false
 health_flourishing: false

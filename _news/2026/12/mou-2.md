@@ -1,7 +1,7 @@
 ---
 hook_en: "Wiplo signs MOU with U.S. drone company Redcat… Joint Technical Evaluation of U.S. Army Reconnaissance Drone 'Black Widow' to Proceed"
 hook_ko: "위플로, 美 드론 기업 레드캣과 MOU 체결… 미 육군 정찰 드론 '블랙위도우' 공동 기술평가 추진"
-tags: []
+tags: ["autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false

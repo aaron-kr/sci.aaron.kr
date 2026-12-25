@@ -1,7 +1,7 @@
 ---
 hook_en: "See the data behind our investigation of deaths at the border"
 hook_ko: "국경 사망 조사에 사용된 데이터를 확인해 보세요"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

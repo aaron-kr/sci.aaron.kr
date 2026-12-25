@@ -1,7 +1,7 @@
 ---
 hook_en: "Finland Looks to Stake a Claim in Small Modular Reactors"
 hook_ko: "핀란드, 소형 모듈 원자로 시장 진출 노린다"
-tags: []
+tags: ["policy", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

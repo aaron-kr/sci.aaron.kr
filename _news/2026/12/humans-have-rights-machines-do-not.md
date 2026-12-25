@@ -1,7 +1,7 @@
 ---
 hook_en: "Humans Have Rights. Machines Do Not"
 hook_ko: "인간에게는 권리가 있다. 기계는 하지 않는다"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

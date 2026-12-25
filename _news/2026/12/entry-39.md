@@ -1,7 +1,7 @@
 ---
 hook_en: "Nishimatsu Construction to Outsource Excavator Operation to Humanoid Robots"
 hook_ko: "日 니시마쓰건설, 휴머노이드 로봇에 굴착기 운전 맡긴다"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: []
 embedded: false
 health_flourishing: false
