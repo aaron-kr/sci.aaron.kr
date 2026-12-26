@@ -1,7 +1,7 @@
 ---
 hook_en: "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"
 hook_ko: "미믹나우: 월드 모델 커리큘럼으로 몇 분 만에 완전 커버리지 대규모 모션 트래킹 구현하기"
-tags: []
+tags: ["locomotion", "motion-capture", "training-efficiency"]
 authors: ["Yen-Jen Wang", "Shuying Deng", "Haozhe Jiang", "S. Shankar Sastry", "Haozhi Qi", "Pieter Abbeel"]
 embedded: false
 health_flourishing: false

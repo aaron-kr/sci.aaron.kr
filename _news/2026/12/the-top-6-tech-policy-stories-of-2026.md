@@ -1,7 +1,7 @@
 ---
 hook_en: "The Top 6 Tech Policy Stories of 2026"
 hook_ko: "2026년 최고의 기술 정책 6가지 이야기"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

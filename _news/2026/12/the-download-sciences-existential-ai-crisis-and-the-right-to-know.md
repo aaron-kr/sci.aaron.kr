@@ -1,7 +1,7 @@
 ---
 hook_en: "The Download: Science’s existential AI crisis and the right to know"
 hook_ko: "다운로드: 과학의 실존적 AI 위기와 알 권리"
-tags: []
+tags: ["policy", "ai-education"]
 authors: []
 embedded: false
 health_flourishing: false

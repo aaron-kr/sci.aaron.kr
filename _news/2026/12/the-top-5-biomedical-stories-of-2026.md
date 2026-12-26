@@ -1,7 +1,7 @@
 ---
 hook_en: "The Top 5 Biomedical Stories of 2026"
 hook_ko: "2026년 최고의 생의학 이야기 5선"
-tags: []
+tags: ["biomedical"]
 authors: []
 embedded: false
 health_flourishing: false

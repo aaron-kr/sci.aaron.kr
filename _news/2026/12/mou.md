@@ -1,7 +1,7 @@
 ---
 hook_en: "UND Robotics Co., Ltd. and Kyungpook National University Bootcamp Project Group Sign MOU to Operate 'On-Campus Outside School'"
 hook_ko: "㈜유엔디로보틱스·경북대학교 부트캠프사업단, ‘학교 밖 현장캠퍼스’ 운영 MOU 체결"
-tags: []
+tags: ["humanoids", "ai-education"]
 authors: []
 embedded: false
 health_flourishing: false

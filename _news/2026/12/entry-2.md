@@ -1,7 +1,7 @@
 ---
 hook_en: "JNJ Tech and Loo Dynamics demonstrate pharmacy-use humanoid robot 'YakManagerBot' in the field"
 hook_ko: "제이엔제이테크·루드다이나믹스, 약국용 휴머노이드 로봇 ‘약매니저봇’ 현장 시연"
-tags: []
+tags: ["humanoids", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

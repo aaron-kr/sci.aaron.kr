@@ -1,7 +1,7 @@
 ---
 hook_en: "The Top 6 Transportation Stories of 2026"
 hook_ko: "2026년 교통 분야 6대 주요 이야기"
-tags: []
+tags: ["autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false

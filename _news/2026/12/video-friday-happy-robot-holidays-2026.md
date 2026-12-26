@@ -1,6 +1,6 @@
 ---
-hook_en: "Video Friday: The Robot You’ll Want to Hug"
-hook_ko: "금요일 영상: 당신이 안아주고 싶은 로봇"
+hook_en: "Video Friday: Happy Robot Holidays 2026!"
+hook_ko: "금요일 영상: 2026년 로봇 기념일을 축하합니다!"
 tags: []
 authors: []
 embedded: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "Video Friday: The Robot You’ll Want to Hug"
+title: "Video Friday: Happy Robot Holidays 2026!"
 source: "IEEE Spectrum Robotics"
 source_lang: "en"
-source_url: "https://spectrum.ieee.org/video-friday-general-purpose-robot"
+source_url: "https://spectrum.ieee.org/video-friday-christmas-robot-2026"
 topic: "physical-ai"
-date: "2026-12-04"
+date: "2026-12-25"
 thumb: null
-dedup_key: "https://spectrum.ieee.org/video-friday-general-purpose-robot"
+dedup_key: "https://spectrum.ieee.org/video-friday-christmas-robot-2026"
 ---
