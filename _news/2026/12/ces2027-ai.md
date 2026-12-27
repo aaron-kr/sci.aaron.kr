@@ -1,7 +1,7 @@
 ---
 hook_en: "CIVA BetaInfinity Intelligence Demonstrates AI System at CES 2027"
 hook_ko: "中베타인피니티 인텔리전스, CES2027서 체화 AI시스템 시연"
-tags: []
+tags: ["humanoids", "embodied-ai"]
 authors: []
 embedded: false
 health_flourishing: false

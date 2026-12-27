@@ -1,7 +1,7 @@
 ---
 hook_en: "Learning to Trade Efficiently with Financial World Models"
 hook_ko: "금융 세계 모델을 활용해 효율적으로 거래하는 법 배우기"
-tags: []
+tags: ["reasoning", "training-efficiency"]
 authors: ["Humzah Merchant", "Bradford Levy", "Randall Balestriero"]
 embedded: false
 health_flourishing: false

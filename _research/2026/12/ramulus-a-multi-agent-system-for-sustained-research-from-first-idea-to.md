@@ -1,7 +1,7 @@
 ---
 hook_en: "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure"
 hook_ko: "근경: 처음 아이디어에서 결론에 이르기까지 지속적인 연구를 위한 다중 에이전트 시스템"
-tags: []
+tags: ["multi-agent", "reasoning"]
 authors: ["Guanlin Mo", "Kangke Cheng", "Hu Ding"]
 embedded: false
 health_flourishing: false

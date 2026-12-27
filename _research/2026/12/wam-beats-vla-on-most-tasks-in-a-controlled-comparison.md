@@ -1,7 +1,7 @@
 ---
 hook_en: "WAM Beats VLA on Most Tasks in a Controlled Comparison"
 hook_ko: "통제된 비교에서 대부분의 과제에 대해 WAM이 VLA를 능가하다"
-tags: []
+tags: ["benchmark", "evaluation"]
 authors: ["Ying Wu", "Boxuan Dong", "Heshuai Li", "Xuanchen Liu", "Yuanhao Guo", "Junyi Hu", "Weijia Wu", "Zhenxiong Tan", "Weihao Yu"]
 embedded: false
 health_flourishing: false

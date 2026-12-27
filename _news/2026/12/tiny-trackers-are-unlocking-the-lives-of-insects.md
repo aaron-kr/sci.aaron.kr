@@ -1,7 +1,7 @@
 ---
 hook_en: "Tiny trackers are unlocking the lives of insects"
 hook_ko: "작은 추적기들이 곤충들의 삶을 밝혀내고 있습니다"
-tags: []
+tags: ["dataset"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Why biologists sense an AI reckoning ahead"
 hook_ko: "왜 생물학자들이 AI의 심판을 예감하는가"
-tags: []
+tags: ["policy", "ai-education"]
 authors: []
 embedded: false
 health_flourishing: false

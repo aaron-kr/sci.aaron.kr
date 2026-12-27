@@ -1,7 +1,7 @@
 ---
 hook_en: "Why biomechanical accuracy matters more than photorealism in humanoid training"
 hook_ko: "휴머노이드 훈련에서 왜 생체역학적 정확성이 사실적 사실감보다 더 중요한가"
-tags: []
+tags: ["humanoids", "training-efficiency"]
 authors: []
 embedded: false
 health_flourishing: false

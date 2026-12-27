@@ -1,7 +1,7 @@
 ---
 hook_en: "Why cataract surgery is an eye-opening challenge for robots"
 hook_ko: "왜 백내장 수술이 로봇에게 도전이 되는지에 대하여"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: []
 embedded: false
 health_flourishing: false

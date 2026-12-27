@@ -1,7 +1,7 @@
 ---
 hook_en: "Cowin Robotics to Fully Launch Semiconductor Wafer Transport Robot Business"
 hook_ko: "코윈로보틱스, 반도체 Wafer 이송 로봇 사업 본격화"
-tags: []
+tags: ["humanoids", "industry"]
 authors: []
 embedded: false
 health_flourishing: false
