@@ -1,7 +1,7 @@
 ---
-hook_en: "Drone Uses Moth Antennae to Follow Scents"
-hook_ko: "드론이 나방의 더듬이를 이용해 냄새를 따라간다"
-tags: ["navigation"]
+hook_en: "A Flying Wing Jet Speeds Toward a 2027 First Flight"
+hook_ko: "플라잉 윙 제트기가 2027년 첫 비행을 향해 속도를 올리다"
+tags: []
 authors: []
 embedded: false
 health_flourishing: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "Drone Uses Moth Antennae to Follow Scents"
+title: "A Flying Wing Jet Speeds Toward a 2027 First Flight"
 source: "IEEE Spectrum (all topics)"
 source_lang: "en"
-source_url: "https://spectrum.ieee.org/moth-antenna-detector-drone"
+source_url: "https://spectrum.ieee.org/jetzero-blended-wing-body"
 topic: "general-ai"
-date: "2026-12-06"
+date: "2026-12-27"
 thumb: null
-dedup_key: "https://spectrum.ieee.org/moth-antenna-detector-drone"
+dedup_key: "https://spectrum.ieee.org/jetzero-blended-wing-body"
 ---

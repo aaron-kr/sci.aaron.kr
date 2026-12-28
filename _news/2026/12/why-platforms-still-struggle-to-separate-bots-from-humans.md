@@ -1,7 +1,7 @@
 ---
 hook_en: "Why Platforms Still Struggle to Separate Bots From Humans"
 hook_ko: "플랫폼이 여전히 봇과 인간을 구분하는 데 어려움을 겪는 이유는 무엇일까"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "The Augsburger Zechzettel Dataset: Evaluating Handwritten Text Recognition Beyond Error Rates"
 hook_ko: "아우크스부르크 제흐체텔 데이터셋: 오류율을 넘어서 손글씨 인식 평가하기"
-tags: []
+tags: ["handwriting", "dataset", "evaluation"]
 authors: ["Fabio Mariani", "Helmut Graser", "B. Ann Tlusty", "Annemarie Friedrich"]
 embedded: false
 health_flourishing: false
