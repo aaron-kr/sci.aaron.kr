@@ -1,7 +1,7 @@
 ---
 hook_en: "U.S. countdown to easing drone operation regulations beyond visual line of sight"
 hook_ko: "美 비가시권 드론 운항 규제 개선 초읽기"
-tags: []
+tags: ["autonomous-driving", "policy"]
 authors: []
 embedded: false
 health_flourishing: false

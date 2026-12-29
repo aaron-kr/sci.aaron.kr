@@ -1,7 +1,7 @@
 ---
 hook_en: "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation"
 hook_ko: "FrontierCutBench: 전문 영상 편집 및 제작을 위한 AI 에이전트 벤치마킹"
-tags: []
+tags: ["benchmark", "industry"]
 authors: ["Qingle Liu", "Chunyu Liu", "Wenyi Li", "Deyao Hong", "Yong Yan", "Kaicheng Yang", "Kaituo Feng", "Mingju Gao", "Zheng Jiang", "Yizhe Chi", "Youjie Zheng", "Zhikai Wang", "Jinxi Li", "Cheng Qian", "Shulin Tian", "Bingxiang He", "Xiangyang Wang", "Lang Feng", "Siqi Zhong", "Qiran Liu", "Calvin Xiao", "Kaisen Yang", "Huan-ang Gao"]
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "A Flying Wing Jet Speeds Toward a 2027 First Flight"
 hook_ko: "플라잉 윙 제트기가 2027년 첫 비행을 향해 속도를 올리다"
-tags: []
+tags: ["autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false

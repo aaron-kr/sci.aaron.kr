@@ -1,7 +1,7 @@
 ---
-hook_en: "Brazil Bets on Building Its Own AI Capabilities"
-hook_ko: "브라질, 자체 AI 역량 구축에 베팅하다"
-tags: ["policy", "industry"]
+hook_en: "Brain-Like Computing Is Coming to Consumers in 2027"
+hook_ko: "뇌와 유사한 컴퓨팅 기술이 2027년에 소비자에게 다가옵니다"
+tags: ["ai-education"]
 authors: []
 embedded: false
 health_flourishing: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "Brazil Bets on Building Its Own AI Capabilities"
+title: "Brain-Like Computing Is Coming to Consumers in 2027"
 source: "IEEE Spectrum (all topics)"
 source_lang: "en"
-source_url: "https://spectrum.ieee.org/brazil-ai-supercomputers-llms"
+source_url: "https://spectrum.ieee.org/neuromorphic-gadgets"
 topic: "general-ai"
-date: "2026-12-07"
+date: "2026-12-28"
 thumb: null
-dedup_key: "https://spectrum.ieee.org/brazil-ai-supercomputers-llms"
+dedup_key: "https://spectrum.ieee.org/neuromorphic-gadgets"
 ---

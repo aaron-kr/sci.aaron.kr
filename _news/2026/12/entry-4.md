@@ -1,7 +1,7 @@
 ---
 hook_en: "Tesla in the U.S. Delivers First Personal Customer of Full Autonomous Vehicle 'Cybercab\""
 hook_ko: "美 테슬라, 완전 자율주행차 ‘사이버캡’ 첫 개인 고객 인도"
-tags: []
+tags: ["autonomous-driving"]
 authors: []
 embedded: false
 health_flourishing: false

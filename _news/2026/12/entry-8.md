@@ -1,6 +1,6 @@
 ---
-hook_en: "Robot Calendar of the Week (Dec 7–13, 2026)"
-hook_ko: "금주의 로봇 캘린더(2026. 12. 7~ 12. 13)"
+hook_en: "Chinese security-specialized robot store opens"
+hook_ko: "中 보안 전문 로봇 매장 문 열어"
 tags: []
 authors: []
 embedded: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "금주의 로봇 캘린더(2026. 12. 7~ 12. 13)"
+title: "中 보안 전문 로봇 매장 문 열어"
 source: "로봇신문 (전체기사)"
 source_lang: "ko"
-source_url: "https://www.irobotnews.com/news/articleView.html?idxno=49972"
+source_url: "https://www.irobotnews.com/news/articleView.html?idxno=50304"
 topic: "physical-ai"
-date: "2026-12-07"
+date: "2026-12-29"
 thumb: null
-dedup_key: "https://www.irobotnews.com/news/articleView.html?idxno=49972"
+dedup_key: "https://www.irobotnews.com/news/articleView.html?idxno=50304"
 ---

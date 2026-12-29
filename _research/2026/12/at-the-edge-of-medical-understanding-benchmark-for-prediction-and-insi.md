@@ -1,7 +1,7 @@
 ---
 hook_en: "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases"
 hook_ko: "의학적 이해의 경계에서: 이상 사례 예측 및 통찰 생성을 위한 벤치마크"
-tags: []
+tags: ["biomedical", "benchmark"]
 authors: ["Mika Littor", "Aakanksha Naik", "Eric Horvitz", "Tom Hope"]
 embedded: false
 health_flourishing: false

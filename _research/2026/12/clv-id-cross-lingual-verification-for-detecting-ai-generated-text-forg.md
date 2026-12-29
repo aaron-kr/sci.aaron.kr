@@ -1,7 +1,7 @@
 ---
 hook_en: "CLV-ID: Cross-Lingual Verification for Detecting AI-Generated Text Forgeries in Multilingual Identity Documents"
 hook_ko: "CLV-ID: 다국어 신분증서에서 AI 생성 텍스트 위조를 탐지하기 위한 교차 언어 검증"
-tags: []
+tags: ["document-parsing", "ai-education"]
 authors: ["Gourab Das", "Pavan Kumar C", "Raghavendra Ramachandra"]
 embedded: false
 health_flourishing: false
