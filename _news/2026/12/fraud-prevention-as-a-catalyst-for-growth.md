@@ -1,7 +1,7 @@
 ---
 hook_en: "Fraud prevention as a catalyst for growth"
 hook_ko: "성장을 촉진하는 촉매로서의 사기 방지"
-tags: []
+tags: ["policy"]
 authors: []
 embedded: false
 health_flourishing: false

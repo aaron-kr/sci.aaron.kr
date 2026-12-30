@@ -1,7 +1,7 @@
 ---
 hook_en: "MotionV2R: LLM-Assisted Clinical Report Generation from Functional Assessment Videos for Patients with Multiple Sclerosis"
 hook_ko: "MotionV2R: 다발성 경화증 환자를 위한 기능 평가 영상 기반 LLM 지원 임상 보고서 생성"
-tags: []
+tags: ["clinical", "reasoning"]
 authors: ["Mingrui Ma", "Muyu Yang", "Sarah Wiehe", "Tiffani S. Franada", "Manuel Enrique Hernandez", "Brynn Adamson", "Yiwen Dong"]
 embedded: false
 health_flourishing: false

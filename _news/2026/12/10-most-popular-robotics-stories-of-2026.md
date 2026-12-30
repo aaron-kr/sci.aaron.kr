@@ -1,14 +1,14 @@
 ---
 hook_en: "10 most popular robotics stories of 2026"
 hook_ko: "2026년 가장 인기 있을 로봇 관련 이야기 10가지"
-tags: []
+tags: ["humanoids", "industry"]
 authors: []
 embedded: false
 health_flourishing: false
 ai_education: false
-coverage_en: null
+coverage_en: 6
 coverage_ko: null
-gap: null
+gap: "en_only"
 marked_for_class: false
 commentary_worthy: false
 commentary_url: null

@@ -1,7 +1,7 @@
 ---
 hook_en: "Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot"
 hook_ko: "작은 폐 종양 발견은 인튜이티브의 아이온 로봇에게 있어 시작에 불과합니다"
-tags: []
+tags: ["humanoids", "industry"]
 authors: []
 embedded: false
 health_flourishing: false

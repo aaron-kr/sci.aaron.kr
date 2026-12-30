@@ -1,7 +1,7 @@
 ---
 hook_en: "Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents"
 hook_ko: "뇌를 기다리지 마세요: 계층적 VLA 에이전트를 위한 지연 시간 인지 계획 프리페칭과 리그라운딩"
-tags: []
+tags: ["humanoids", "reasoning"]
 authors: ["Junyan Liu", "Cheng Peng", "Song Hu", "Kun Zou", "Peijie Huang", "Bowen Zhang", "Xiaojiang Peng", "Ah Chung Tsoi"]
 embedded: false
 health_flourishing: false
