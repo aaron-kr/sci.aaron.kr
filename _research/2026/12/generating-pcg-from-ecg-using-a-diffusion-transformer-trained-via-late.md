@@ -1,7 +1,7 @@
 ---
 hook_en: "Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching"
 hook_ko: "잠재 흐름 매칭으로 학습된 확산 변환기를 이용한 ECG로부터 PCG 생성"
-tags: []
+tags: ["benchmark", "evaluation"]
 authors: ["Mahmoud Fakhry", "Mario Martínez Vitutia"]
 embedded: false
 health_flourishing: false

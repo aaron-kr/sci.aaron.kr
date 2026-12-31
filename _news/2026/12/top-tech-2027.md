@@ -1,7 +1,7 @@
 ---
-hook_en: "AI Feature Films Test the Limits of Model Consistency"
-hook_ko: "AI 특징 필름이 모델 일관성의 한계를 시험하다"
-tags: ["evaluation"]
+hook_en: "Top Tech 2027"
+hook_ko: "톱 테크 2027"
+tags: []
 authors: []
 embedded: false
 health_flourishing: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "AI Feature Films Test the Limits of Model Consistency"
+title: "Top Tech 2027"
 source: "IEEE Spectrum (all topics)"
 source_lang: "en"
-source_url: "https://spectrum.ieee.org/ai-movie-seedance-sora-films"
+source_url: "https://spectrum.ieee.org/top-tech-january-2027"
 topic: "general-ai"
-date: "2026-12-09"
+date: "2026-12-30"
 thumb: null
-dedup_key: "https://spectrum.ieee.org/ai-movie-seedance-sora-films"
+dedup_key: "https://spectrum.ieee.org/top-tech-january-2027"
 ---

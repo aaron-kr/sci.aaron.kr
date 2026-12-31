@@ -1,7 +1,7 @@
 ---
-hook_en: "New Data Center Demos an Energy-Saving Mode"
-hook_ko: "새 데이터 센터, 에너지 절약 모드 시연"
-tags: ["industry"]
+hook_en: "11 Engineering Milestones to Expect in 2027"
+hook_ko: "2027년에 기대할 수 있는 11가지 공학 이정표"
+tags: []
 authors: []
 embedded: false
 health_flourishing: false
@@ -17,12 +17,12 @@ pin_priority: null
 pin_own_research: false
 pin_image: null
 raw_wire: false
-title: "New Data Center Demos an Energy-Saving Mode"
+title: "11 Engineering Milestones to Expect in 2027"
 source: "IEEE Spectrum (all topics)"
 source_lang: "en"
-source_url: "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
+source_url: "https://spectrum.ieee.org/engineering-milestones-in-2027"
 topic: "general-ai"
-date: "2026-12-09"
+date: "2026-12-30"
 thumb: null
-dedup_key: "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
+dedup_key: "https://spectrum.ieee.org/engineering-milestones-in-2027"
 ---

@@ -1,7 +1,7 @@
 ---
 hook_en: "Chinese security-specialized robot store opens"
 hook_ko: "中 보안 전문 로봇 매장 문 열어"
-tags: []
+tags: ["humanoids"]
 authors: []
 embedded: false
 health_flourishing: false

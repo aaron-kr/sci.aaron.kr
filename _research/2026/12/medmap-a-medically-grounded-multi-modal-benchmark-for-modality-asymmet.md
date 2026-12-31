@@ -1,7 +1,7 @@
 ---
 hook_en: "MedMAP: A Medically Grounded Multi-Modal Benchmark for Modality-Asymmetric Privacy"
 hook_ko: "MedMAP: 양식 비대칭 프라이버시를 위한 의학 기반 다중 모달 벤치마크"
-tags: []
+tags: ["biomedical", "benchmark", "dataset"]
 authors: ["Kaushik Ningappa Doddamani", "Karthick Krishna Mahendran", "Janardhan Kulkarni", "Abhradeep Guha Thakurta", "Saurav Prakash", "Krishna Pillutla"]
 embedded: false
 health_flourishing: false

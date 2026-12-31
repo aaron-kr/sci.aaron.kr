@@ -1,7 +1,7 @@
 ---
 hook_en: "JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation"
 hook_ko: "JoyBench 1.0: 장거리 로봇 조작을 위한 벤치마크 및 짝지어진 자기중심 데이터셋"
-tags: []
+tags: ["benchmark", "dataset", "manipulation"]
 authors: ["Dongjiang Li", "Chenshuo Wang", "Yang Zhang", "Zimu Han", "Wenshuo Zhou", "Ning Qiao", "Lei Kang", "Fei Hu", "Wenxuan Feng", "Shuguang Chu", "Xiang Liu", "Jiawei Li", "Junwu Xiong", "Chenguang Gui", "Xiaotian Wang", "Hao Dong", "Yicheng Gong", "Peng Cao"]
 embedded: false
 health_flourishing: false

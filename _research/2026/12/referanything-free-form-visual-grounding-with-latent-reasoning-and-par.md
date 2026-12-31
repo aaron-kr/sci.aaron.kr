@@ -1,7 +1,7 @@
 ---
 hook_en: "ReferAnything: Free-form Visual Grounding with Latent Reasoning and Parallel Decoding"
 hook_ko: "언급할 대상: 잠재적 추론과 병렬 해독을 활용한 자유형 시각적 접지"
-tags: []
+tags: ["reasoning"]
 authors: ["Yi Pan", "Tianyi Gao", "Chuyi Wang", "Zhengda Zhou", "Changwei Lin", "Zihan He", "Daliang Xu", "Weijie Zhu", "Xin Wei", "Zhiyu Lin", "Kaicheng Yang", "Hongbo Sun", "Xuyang Zhou", "Ye Yuan", "Han Fang", "Hao Sun"]
 embedded: false
 health_flourishing: false

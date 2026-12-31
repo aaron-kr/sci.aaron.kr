@@ -1,7 +1,7 @@
 ---
 hook_en: "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents"
 hook_ko: "PodeRUA: 포인팅과 코딩으로 소형 VLM을 로봇용 에이전트로 전환하다"
-tags: []
+tags: ["humanoids", "manipulation"]
 authors: ["Chongyu Fan", "Gaowen Liu", "Ramana Rao Kompella", "Sijia Liu"]
 embedded: false
 health_flourishing: false

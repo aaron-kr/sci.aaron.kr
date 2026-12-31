@@ -1,7 +1,7 @@
 ---
 hook_en: "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes"
 hook_ko: "MimicDuo: 몇 분 만에 일반 휴머노이드 모션 추적을 위한 미분 가능 물리학과 정책 학습 공동 설계"
-tags: []
+tags: ["humanoids", "manipulation", "training-efficiency"]
 authors: ["Yufei Jia", "Zhanxiang Cao", "Simiao Wang", "Zifan Wang", "Meng Li", "Heng Zhang", "Hanqing Cui", "Yue Gao", "Mingrui Yu"]
 embedded: false
 health_flourishing: false

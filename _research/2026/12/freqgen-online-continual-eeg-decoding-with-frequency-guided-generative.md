@@ -1,7 +1,7 @@
 ---
 hook_en: "FreqGen: Online Continual EEG Decoding with Frequency Guided Generative Replay"
 hook_ko: "FreqGen: 주파수 가이드 생성 재생을 이용한 온라인 지속적 EEG 디코딩"
-tags: []
+tags: ["training-efficiency", "benchmark"]
 authors: ["Rahma Aroua", "Leila Ben Othman", "Zhongling Ji", "Tiehang Duan"]
 embedded: false
 health_flourishing: false

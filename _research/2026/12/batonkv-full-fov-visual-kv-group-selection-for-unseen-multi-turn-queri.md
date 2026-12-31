@@ -1,7 +1,7 @@
 ---
 hook_en: "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models"
 hook_ko: "BatonKV: 시각-언어 모델에서 예상치 못한 다중 턴 쿼리를 위한 전면 시야각 시각 KV 그룹 선택"
-tags: []
+tags: ["reasoning"]
 authors: ["Xiyao Wang", "Peijiang Yuan", "Haoran Wang", "Feng Su"]
 embedded: false
 health_flourishing: false
