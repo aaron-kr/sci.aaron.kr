@@ -1,0 +1,28 @@
+---
+hook_en: "Is your organization ready for robots?"
+hook_ko: "귀사의 조직은 로봇에 대비되어 있나요?"
+tags: []
+authors: []
+embedded: false
+health_flourishing: false
+ai_education: false
+coverage_en: null
+coverage_ko: null
+gap: null
+marked_for_class: false
+commentary_worthy: false
+commentary_url: null
+commentary_video_url: null
+pin_priority: null
+pin_own_research: false
+pin_image: null
+raw_wire: false
+title: "Is your organization ready for robots?"
+source: "The Robot Report"
+source_lang: "en"
+source_url: "https://www.therobotreport.com/is-your-organization-ready-for-robots/"
+topic: "physical-ai"
+date: "2026-12-31"
+thumb: null
+dedup_key: "https://www.therobotreport.com/is-your-organization-ready-for-robots/"
+---

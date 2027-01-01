@@ -1,7 +1,7 @@
 ---
 hook_en: "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts"
 hook_ko: "DESA: 통합 강화 전문가를 위한 전달 에너지 스펙트럼 할당"
-tags: []
+tags: ["training-efficiency"]
 authors: ["Hongbo Zhao", "Fanhu Zeng", "Mingkun Yang", "Fei Zhu", "Zhibo Yang", "Shuai Bai", "Gaofeng Meng", "Zhaoxiang Zhang"]
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Bridging Perceptual and Analytic Dynamics via Function Alignment"
 hook_ko: "함수 정렬을 통한 지각적 역학과 분석적 역학의 연결"
-tags: []
+tags: ["reasoning"]
 authors: ["Yuxuan Wu", "Gus Xia"]
 embedded: false
 health_flourishing: false

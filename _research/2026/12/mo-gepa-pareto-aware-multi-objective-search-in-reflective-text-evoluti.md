@@ -1,7 +1,7 @@
 ---
 hook_en: "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution"
 hook_ko: "MO-GEPA: 반성적 텍스트 진화에서 파레토 인지 다목적 탐색"
-tags: []
+tags: ["reasoning", "benchmark"]
 authors: ["Shabnam Hassani", "Amin Nikanjam", "Soroosh Shahtalebi"]
 embedded: false
 health_flourishing: false

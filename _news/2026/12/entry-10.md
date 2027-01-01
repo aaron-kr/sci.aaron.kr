@@ -1,7 +1,7 @@
 ---
 hook_en: "Chongqing Hospital in China Monitors Chemotherapy Drug Procedures with Humanoid Robots"
 hook_ko: "中 충칭 병원, 휴머노이드 로봇으로 항암치료제 시술 모니터링"
-tags: []
+tags: ["humanoids", "biomedical"]
 authors: []
 embedded: false
 health_flourishing: false

@@ -1,7 +1,7 @@
 ---
 hook_en: "Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model"
 hook_ko: "Inthanon OCR: 0.85B-파라미터 모델을 활용한 태국어 문서 및 필기 인식"
-tags: []
+tags: ["ocr", "handwriting", "benchmark"]
 authors: ["Phurinat Polasa", "Thanapon Thanadunpremdet", "Pattarapol Vanitchayakitpaiboon", "Phatthanasak Kraiduang", "Kritpawit Soongswang", "Narabodee Rodjananant", "Phasin Petluechai", "Saksorn Ruangtanusak"]
 embedded: false
 health_flourishing: false

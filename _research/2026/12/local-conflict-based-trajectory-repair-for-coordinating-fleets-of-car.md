@@ -1,7 +1,7 @@
 ---
 hook_en: "Local Conflict-Based Trajectory Repair for Coordinating Fleets of Car-Like Unmanned Ground Vehicles"
 hook_ko: "자동차형 무인 지상 차량 군집 조정을 위한 지역 갈등 기반 궤적 복구"
-tags: []
+tags: ["multi-agent", "navigation", "autonomous-driving"]
 authors: ["Batbaina Guikoura", "Daniel Bonilla Licea", "Giuseppe Silano"]
 embedded: false
 health_flourishing: false

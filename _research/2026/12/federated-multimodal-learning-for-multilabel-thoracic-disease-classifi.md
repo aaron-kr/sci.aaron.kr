@@ -1,7 +1,7 @@
 ---
 hook_en: "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med"
 hook_ko: "LLaVA-Med를 활용한 다중 라벨 흉부 질환 분류를 위한 연합 다중 모달 학습"
-tags: []
+tags: ["biomedical", "clinical", "training-efficiency"]
 authors: ["Deepti Gupta", "Lulu Xie", "Akshay Mhatre", "Noujoud Nader", "Lavanya Elluria", "Jia Zou"]
 embedded: false
 health_flourishing: false
