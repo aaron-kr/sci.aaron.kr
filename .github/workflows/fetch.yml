@@ -2,8 +2,9 @@ name: Fetch sources
 
 on:
   schedule:
-    # once a day, 21:00 UTC ≈ 06:00 KST — see SETUP.md to change the cadence
-    - cron: "0 21 * * *"
+    # once a month, on the 1st, 21:00 UTC (= 2nd, 06:00 KST). Was daily until
+    # Jan 2027; for daily again use "0 21 * * *". See SETUP.md.
+    - cron: "0 21 1 * *"
   workflow_dispatch: {}
 
 permissions:
@@ -13,11 +14,11 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # reading_frequency.py needs full history, not just the latest commit
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -55,6 +56,8 @@ jobs:
 
       - name: Prune old, unbookmarked, unsummarized news
         run: python scripts/prune_news.py
+        env:
+          NEWS_RETENTION_DAYS: "45" # longer than the monthly fetch gap
 
       - name: Commit new entries
         run: |

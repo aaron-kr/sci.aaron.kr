@@ -125,7 +125,7 @@ summaries are his own writing, not machine translations of the source. See
 
 ## Status
 
-Live at [sci.aaron.kr](https://sci.aaron.kr), fetching daily, Firebase auth
+Live at [sci.aaron.kr](https://sci.aaron.kr), fetching monthly, Firebase auth
 configured and working. Ongoing: Aaron actually writing summaries (the
 site's real point — everything else is scaffolding for that habit), and a
 `prune_news.py` retention job keeping the `_news/` archive from growing

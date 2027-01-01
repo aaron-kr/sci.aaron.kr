@@ -1,21 +1,22 @@
-name: Weekly digest
+name: Monthly digest
 
 on:
   schedule:
-    # Wednesdays 09:00 UTC = Wed 18:00 KST — change the day/time here, see SETUP.md
-    - cron: "0 9 * * 3"
+    # monthly, on the 2nd, 09:00 UTC = 18:00 KST, after the monthly fetch. See SETUP.md
+    - cron: "0 9 2 * *"
   workflow_dispatch: {}
 
 jobs:
   digest:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - name: Send weekly digest
+      - name: Send monthly digest
         run: python scripts/send_digest.py
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           DIGEST_TO_EMAIL: ${{ secrets.DIGEST_TO_EMAIL }}
+          DIGEST_DAYS: "31"
