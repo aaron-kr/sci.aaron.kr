@@ -1,9 +1,9 @@
-name: Monthly digest
+name: Email digest (manual)
 
+# Manual only since Jan 2027: nobody needs the email now, and Resend refuses it
+# until sci.aaron.kr is verified at https://resend.com/domains. To bring it back,
+# verify the domain and add a schedule, e.g. cron "0 9 2 * *". See SETUP.md.
 on:
-  schedule:
-    # monthly, on the 2nd, 09:00 UTC = 18:00 KST, after the monthly fetch. See SETUP.md
-    - cron: "0 9 2 * *"
   workflow_dispatch: {}
 
 jobs:

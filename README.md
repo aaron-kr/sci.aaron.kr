@@ -61,7 +61,7 @@ people too.
 
 ## Why static + Jekyll + GitHub Actions
 
-A GitHub Action runs daily (not every 4–6 hours — a personal reading log
+A GitHub Action runs monthly (not every 4–6 hours — a personal reading log
 doesn't need that polling rate), fetches sources with plain Python (stdlib
 only, no dependencies to maintain), and commits the results straight into
 Jekyll collections (`_research/`, `_news/`). GitHub Pages' own Jekyll build
@@ -74,7 +74,7 @@ API usage).
 
 - **Jekyll** — collections for research/news, `_layouts` + `_includes` for
   shared chrome, `assets/css/main.css` + `assets/js/main.js`.
-- GitHub Actions — daily fetch cron, weekly digest cron.
+- GitHub Actions — monthly fetch cron, manual email digest.
 - arXiv API for papers (works today, zero setup).
 - Plain RSS parsing (works today, zero setup).
 - Naver Open API for Korean keyword search (needs a free app registration — see `SETUP.md`).

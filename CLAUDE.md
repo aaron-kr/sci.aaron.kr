@@ -1110,12 +1110,11 @@ implemented.
 
 ## Build pipeline (now partially real, not just proposed)
 
-> **Since 2027-01-01 both Actions run monthly**, not daily/weekly: fetch on the
-> 1st (21:00 UTC), digest on the 2nd (09:00 UTC). News is kept 45 days
-> (`NEWS_RETENTION_DAYS`) so a monthly run does not prune what it just added.
-> The site is not in active class use; revisit before the next semester. The
-> digest had failed with a 403 since Aug 2026: Resend rejects Python's default
-> user agent, so `send_digest.py` now sets its own and prints the error body.
+> **Since 2027-01-01** the fetch runs monthly, on the 1st (21:00 UTC), not daily.
+> News is kept 45 days (`NEWS_RETENTION_DAYS`) so a monthly run does not prune
+> what it just added. The email digest is manual only: it failed since Aug 2026
+> because `sci.aaron.kr` was never verified at Resend (403), and it is not needed
+> now. The site is not in active class use; revisit before the next semester.
 
 1. **`.github/workflows/fetch.yml`** — daily cron (`0 21 * * *` UTC ≈ 06:00
    KST; was 4–6 hours in earlier planning, **changed to once daily** this

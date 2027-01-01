@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Email digest via Resend (monthly since Jan 2027) — the period's pinned/commentary-worthy
+"""Email digest via Resend (run by hand since Jan 2027) — the period's pinned/commentary-worthy
 entries, sent once. Requires RESEND_API_KEY and DIGEST_TO_EMAIL. See SETUP.md.
 ("Marked for class" isn't part of this anymore — it moved to Firestore as of
 Session 7, see CLAUDE.md; the reading list itself is now the record.)
@@ -92,7 +92,6 @@ def send(api_key, to_email, html):
     req = urllib.request.Request("https://api.resend.com/emails", data=body, headers={
         "content-type": "application/json",
         "authorization": f"Bearer {api_key}",
-        # Resend refuses Python's default user agent with a 403.
         "user-agent": "scientia-digest/1.0",
     })
     try:

@@ -129,7 +129,7 @@ $5.00 / million output tokens, as of this writing):**
 
 ---
 
-## 5. Resend (email digest, monthly since Jan 2027)
+## 5. Resend (email digest, off since Jan 2027)
 
 1. Go to **resend.com** → sign up (free tier: 3,000 emails/month, 100/day —
    one weekly digest to yourself needs 4/month).
